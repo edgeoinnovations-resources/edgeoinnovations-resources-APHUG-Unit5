@@ -1,0 +1,1747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌍</text></svg>">
+<title>AP Human Geography — Unit 5: Agriculture and Rural Land-Use Patterns and Processes</title>
+<style>
+:root{
+  --parchment:#f5eeDC; --parchment2:#efe5c8; --ink:#2c2318; --ink-soft:#5a4d3a;
+  --stamp-red:#a33b2e; --stamp-blue:#2e5a7a; --stamp-green:#4a6b3a; --gold:#b8860b;
+  --card:#fffdf5; --line:#d8c9a3; --ok:#2f7d4f; --warn:#b26a1f; --bad:#a33b2e;
+  --shadow:0 3px 10px rgba(60,45,20,.18);
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+body{font-family:Georgia,'Times New Roman',serif; background:var(--parchment); color:var(--ink); min-height:100vh;
+  background-image:radial-gradient(circle at 20% 10%, rgba(184,134,11,.06), transparent 40%),radial-gradient(circle at 85% 80%, rgba(46,90,122,.05), transparent 45%);}
+h1,h2,h3,h4{font-family:Georgia,serif; letter-spacing:.4px;}
+button{font-family:inherit; cursor:pointer;}
+header{background:linear-gradient(160deg,#2c2318,#453723); color:#f0e6cd; padding:18px 24px 14px; border-bottom:4px double var(--gold);}
+header h1{font-size:1.35rem; font-variant:small-caps; letter-spacing:1.5px;}
+header .sub{font-size:.85rem; color:#cdbd97; font-style:italic; margin-top:2px;}
+nav{display:flex; flex-wrap:wrap; gap:6px; padding:10px 20px; background:#3b3020; border-bottom:2px solid var(--gold); position:sticky; top:0; z-index:50;}
+nav button{background:transparent; border:1px solid #7a6a48; color:#e8dcbc; padding:6px 13px; border-radius:4px; font-size:.85rem; transition:.15s;}
+nav button:hover{background:#544529;}
+nav button.active{background:var(--gold); color:#241d10; border-color:var(--gold); font-weight:bold;}
+nav button.locked{opacity:.45;}
+nav button .lockic{font-size:.75rem;}
+main{max-width:1000px; margin:0 auto; padding:26px 18px 80px;}
+.view{display:none;} .view.on{display:block;}
+.card{background:var(--card); border:1px solid var(--line); border-radius:8px; box-shadow:var(--shadow); padding:20px 22px; margin-bottom:18px;}
+.card h2{font-variant:small-caps; color:var(--stamp-blue); border-bottom:2px solid var(--line); padding-bottom:6px; margin-bottom:12px;}
+.card h3{color:var(--ink-soft); margin:14px 0 8px;}
+.muted{color:var(--ink-soft); font-size:.9rem;}
+.small{font-size:.82rem;}
+.tag{display:inline-block; font-size:.7rem; padding:2px 8px; border-radius:10px; border:1px solid var(--line); background:var(--parchment2); color:var(--ink-soft); margin-left:6px; vertical-align:middle; font-family:Verdana,sans-serif;}
+.tag.core{background:#dfe9db; border-color:#9db78f; color:#33512a;}
+.tag.dok1{background:#e7edf3; color:#2e5a7a;} .tag.dok2{background:#e9efdf; color:#4a6b3a;}
+.tag.dok3{background:#f3ead9; color:#8a5a12;} .tag.dok4{background:#f0dfdc; color:#a33b2e;}
+.btn{background:var(--stamp-blue); color:#fff; border:none; padding:9px 18px; border-radius:5px; font-size:.92rem; box-shadow:var(--shadow);}
+.btn:hover{filter:brightness(1.12);}
+.btn.gold{background:var(--gold);} .btn.green{background:var(--ok);} .btn.red{background:var(--stamp-red);}
+.btn.ghost{background:transparent; color:var(--stamp-blue); border:1.5px solid var(--stamp-blue); box-shadow:none;}
+.btn:disabled{opacity:.5; cursor:not-allowed;}
+.btn.sm{padding:5px 12px; font-size:.8rem;}
+.row{display:flex; gap:12px; flex-wrap:wrap; align-items:center;}
+.grid2{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px;}
+.grid3{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px;}
+/* Passport */
+.passport-topic{border:1.5px solid var(--line); border-radius:8px; padding:14px; background:var(--card); position:relative;}
+.passport-topic h4{font-size:.95rem; color:var(--stamp-blue);}
+.meter{height:9px; background:var(--parchment2); border-radius:5px; margin-top:8px; overflow:hidden; border:1px solid var(--line);}
+.meter>div{height:100%; background:linear-gradient(90deg,var(--stamp-blue),var(--ok)); border-radius:5px; transition:width .5s;}
+.stamp{position:absolute; top:8px; right:10px; font-size:1.5rem; transform:rotate(-12deg); opacity:0; transition:.4s;}
+.stamp.got{opacity:1;}
+.stagecard{border:2px solid var(--line); border-radius:10px; padding:16px; background:var(--card); box-shadow:var(--shadow);}
+.stagecard.locked{opacity:.55; background:var(--parchment2);}
+.stagecard h3{color:var(--stamp-red); font-variant:small-caps;}
+/* Flashcards */
+.fcard{max-width:520px; margin:0 auto; perspective:1200px; cursor:pointer;}
+.fcard-inner{position:relative; width:100%; min-height:260px; transition:transform .5s; transform-style:preserve-3d;}
+.fcard.flipped .fcard-inner{transform:rotateY(180deg);}
+.fface{position:absolute; inset:0; backface-visibility:hidden; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; border:2px solid var(--gold); border-radius:12px; background:var(--card); padding:24px; box-shadow:var(--shadow); text-align:center;}
+.fface.back{transform:rotateY(180deg); background:#fbf6e7;}
+.fface .term{font-size:1.5rem; font-weight:bold; color:var(--stamp-blue);}
+.fface .def{font-size:1rem; line-height:1.55;}
+.audio-btn{background:var(--stamp-red); color:#fff; border:none; width:46px; height:46px; border-radius:50%; font-size:1.2rem; box-shadow:var(--shadow);}
+.audio-btn.sm{width:30px; height:30px; font-size:.8rem;}
+.audio-btn:disabled{background:#bbb;}
+/* Quiz options */
+.opt{display:block; width:100%; text-align:left; margin:7px 0; padding:11px 14px; border:1.5px solid var(--line); border-radius:6px; background:var(--card); font-size:.95rem; transition:.15s;}
+.opt:hover{border-color:var(--stamp-blue); background:#f3f7fa;}
+.opt.right{background:#e2efe2; border-color:var(--ok); font-weight:bold;}
+.opt.wrong{background:#f6e2df; border-color:var(--bad);}
+.opt:disabled{cursor:default;}
+/* Drag & drop */
+.chip{display:inline-block; padding:8px 14px; border:1.5px solid var(--stamp-blue); border-radius:20px; background:#eef4f8; margin:5px; cursor:grab; font-size:.88rem; user-select:none;}
+.chip.sel{outline:3px solid var(--gold); background:#fdf3d7;}
+.chip.done{opacity:.35; cursor:default;}
+.bin{border:2px dashed var(--line); border-radius:8px; min-height:90px; padding:10px; background:var(--parchment2); transition:.15s;}
+.bin.over{border-color:var(--gold); background:#f7edd2;}
+.bin h4{font-size:.85rem; color:var(--ink-soft); margin-bottom:6px; text-align:center;}
+.bin .placed{display:inline-block; padding:4px 10px; margin:3px; border-radius:14px; font-size:.78rem; background:var(--card); border:1px solid var(--line);}
+.bin .placed.ok{border-color:var(--ok); background:#e2efe2;}
+.bin .placed.no{border-color:var(--bad); background:#f6e2df; text-decoration:line-through;}
+/* Blitz */
+.blitz-hud{display:flex; justify-content:space-between; font-family:Verdana,sans-serif; font-size:.9rem; background:#3b3020; color:#f0e6cd; padding:9px 16px; border-radius:6px; margin-bottom:14px;}
+.blitz-hud b{color:var(--gold);}
+/* Chat / debate */
+.chatbox{max-height:430px; overflow-y:auto; border:1px solid var(--line); border-radius:8px; padding:14px; background:var(--parchment2); margin-bottom:12px;}
+.msg{margin:9px 0; padding:11px 14px; border-radius:9px; max-width:88%; line-height:1.5; font-size:.93rem; white-space:pre-wrap;}
+.msg.ai{background:#e9e1cd; border:1px solid var(--line);}
+.msg.me{background:#dfe9f0; border:1px solid #b3c8d6; margin-left:auto;}
+.msg.judge{background:#f5e9d0; border:2px solid var(--gold);}
+.msg .who{font-size:.7rem; text-transform:uppercase; letter-spacing:1px; color:var(--ink-soft); margin-bottom:4px; font-family:Verdana,sans-serif;}
+textarea{width:100%; min-height:90px; padding:10px; border:1.5px solid var(--line); border-radius:6px; font-family:inherit; font-size:.95rem; background:var(--card); resize:vertical;}
+input[type=text],input[type=password],select{padding:8px 10px; border:1.5px solid var(--line); border-radius:5px; font-family:inherit; font-size:.9rem; background:var(--card);}
+/* Grading */
+.gr-row{display:flex; gap:10px; align-items:flex-start; padding:9px 0; border-bottom:1px dashed var(--line);}
+.gr-ic{font-size:1.1rem; width:26px; text-align:center; flex-shrink:0;}
+.gr-pt{font-weight:bold; font-size:.85rem; color:var(--stamp-blue); width:70px; flex-shrink:0;}
+.feedback-good{background:#e6efe6; border-left:4px solid var(--ok); padding:10px 14px; border-radius:0 6px 6px 0; margin:8px 0;}
+.feedback-bad{background:#f6e9e7; border-left:4px solid var(--bad); padding:10px 14px; border-radius:0 6px 6px 0; margin:8px 0;}
+.spin{display:inline-block; width:16px; height:16px; border:3px solid var(--line); border-top-color:var(--stamp-blue); border-radius:50%; animation:sp 1s linear infinite; vertical-align:middle;}
+@keyframes sp{to{transform:rotate(360deg)}}
+.banner{padding:10px 16px; border-radius:6px; margin-bottom:14px; font-size:.9rem;}
+.banner.info{background:#e7edf3; border:1px solid #b3c8d6;}
+.banner.warn{background:#f7edd2; border:1px solid var(--gold);}
+video{width:100%; border-radius:8px; border:2px solid var(--line); background:#000;}
+.vgrid{display:grid; grid-template-columns:1fr; gap:22px;}
+.scorebar{display:flex; gap:8px; flex-wrap:wrap; margin:10px 0;}
+.scorebar .pt{width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:Verdana,sans-serif; font-size:.8rem; border:2px solid var(--line); background:var(--parchment2);}
+.scorebar .pt.won{background:var(--ok); color:#fff; border-color:var(--ok);}
+.scorebar .pt.lost{background:var(--bad); color:#fff; border-color:var(--bad);}
+canvas#vmap{border:2px solid var(--line); border-radius:8px; background:#f3ecd8; cursor:crosshair; max-width:100%;}
+.footer-note{text-align:center; color:var(--ink-soft); font-size:.78rem; margin-top:40px; font-style:italic;}
+table.report{width:100%; border-collapse:collapse; font-size:.88rem;}
+table.report th,table.report td{border:1px solid var(--line); padding:7px 10px; text-align:left;}
+table.report th{background:var(--parchment2); font-variant:small-caps;}
+.bigscore{font-size:2.6rem; text-align:center; color:var(--stamp-blue); font-weight:bold; margin:10px 0;}
+.confetti{font-size:1.6rem; text-align:center;}
+@media(max-width:640px){ main{padding:16px 10px 60px;} .card{padding:14px;} }
+</style>
+</head>
+<body>
+<header>
+  <h1>🌾 Unit 5 · Agriculture and Rural Land-Use Patterns and Processes</h1>
+  <div class="sub">An interactive expedition from the first domesticated wheat to tonight's dinner plate — earn your Geographer's Passport</div>
+</header>
+<nav id="nav"></nav>
+<main id="app"></main>
+<div class="footer-note">Built from the AP® Human Geography CED (© College Board), AMSCO Unit 1 materials, and Paul's study library. AI grading: cold reader, warm explanations.</div>
+</body>
+<script>
+"use strict";
+/* ============================ UNIT 5 DATA ============================ */
+const U = {
+  num: 5,
+  title: "Agriculture and Rural Land-Use Patterns and Processes",
+  emoji: "🌾",
+  subtitle: "An interactive expedition from the first domesticated wheat to tonight's dinner plate — earn your Geographer's Passport",
+  intro: "Unit 5 traces how humans turned wild plants and animals into a planet-spanning food system: where farming began, how three revolutions transformed it, why farmers grow what they grow where they grow it, and what all that plowing, herding, and shipping does to the land and to us. You'll sort farming systems, argue with a Neo-Malthusian, decode von Thünen's rings, and map your own foodshed.",
+
+  TOPICS: {
+    "5.1": {name:"Introduction to Agriculture", lo:"PSO-5.A"},
+    "5.2": {name:"Settlement Patterns and Survey Methods", lo:"PSO-5.B"},
+    "5.3": {name:"Agricultural Origins and Diffusions", lo:"SPS-5.A/B"},
+    "5.4": {name:"The Second Agricultural Revolution", lo:"SPS-5.C"},
+    "5.5": {name:"The Green Revolution", lo:"SPS-5.D"},
+    "5.6": {name:"Agricultural Production Regions", lo:"PSO-5.C"},
+    "5.7": {name:"Spatial Organization of Agriculture", lo:"PSO-5.C"},
+    "5.8": {name:"Von Thünen Model", lo:"PSO-5.D"},
+    "5.9": {name:"The Global System of Agriculture", lo:"PSO-5.E"},
+    "5.10": {name:"Consequences of Agricultural Practices", lo:"IMP-5.A"},
+    "5.11": {name:"Challenges of Contemporary Agriculture", lo:"IMP-5.B"},
+    "5.12": {name:"Women in Agriculture", lo:"IMP-5.C"}
+  },
+
+  VOCAB: [
+  {t:"Agribusiness", topic:"5.7", tier:"core", a:"01 Agribusiness.mp3",
+   d:"The integration of farming into a large-scale corporate network of seed and chemical suppliers, machinery makers, processors, distributors, and retailers. The farm becomes just one link in a vertically integrated, profit-driven chain."},
+  {t:"Agricultural Production in the United States", topic:"5.6", tier:"plus", a:"02 Agricultural Production in the United States.mp3",
+   d:"U.S. farming is overwhelmingly commercial, mechanized, and capital-intensive, employing only 1–2% of workers while producing huge surpluses. Regions specialize: dairy near northeastern cities, grain on the Great Plains, mixed crop/livestock in the Corn Belt, specialty crops in California."},
+  {t:"Agriculture", topic:"5.1", tier:"core", a:"03 Agriculture.mp3",
+   d:"The deliberate cultivation of plants and raising of animals to produce food, fiber, and fuel — a primary economic activity and humanity's most fundamental modification of the natural landscape."},
+  {t:"Aquaculture", topic:"5.11", tier:"core", a:"04 Aquaculture.mp3",
+   d:"The controlled raising of fish, shellfish, and seaweed in ponds, tanks, or coastal net pens. It has boomed as wild fisheries decline, but raises concerns about water pollution, disease spread to wild stocks, and wetland destruction."},
+  {t:"Biomass", topic:"5.1", tier:"plus", a:"05 Biomass.mp3",
+   d:"Organic material — wood, crop residues, animal waste, energy crops — burned or converted into fuels like ethanol and biodiesel. Renewable in principle, though its land, water, and fertilizer demands are debated."},
+  {t:"Biopharming", topic:"5.11", tier:"plus", a:"06 Biopharming.mp3",
+   d:"Genetically engineering crops or livestock to produce pharmaceutical compounds such as vaccines or antibodies. Controversial because engineered genes could cross-pollinate into the everyday food supply."},
+  {t:"Biotechnology", topic:"5.11", tier:"core", a:"07 Biotechnology.mp3",
+   d:"The scientific modification of living organisms — genetic engineering, tissue culture, selective breeding — for human purposes. In agriculture it underpins both Green Revolution seed varieties and modern GMOs."},
+  {t:"Capital-Intensive vs. Labor-Intensive Agriculture", topic:"5.6", tier:"plus", a:"08 Capital-Intensive vs. Labor-Intensive Agriculture.mp3",
+   d:"Capital-intensive farming substitutes machinery and chemical inputs for human labor, as in commercial farming of developed countries. Labor-intensive farming applies massive human work per unit of land, as in Asian wet-rice cultivation."},
+  {t:"Commercial Agriculture", topic:"5.6", tier:"core", a:"09 Commercial Agriculture.mp3",
+   d:"Farming whose primary purpose is selling output for profit rather than feeding the farm household. Typically large-scale, mechanized, specialized in a few products, and plugged into agribusiness supply chains."},
+  {t:"Commercial Grain Farming", topic:"5.6", tier:"core", a:"10 Commercial Grain Farming.mp3",
+   d:"Large-scale, heavily mechanized cultivation of wheat and other cereals for sale, typically in semiarid interiors like the Great Plains and Eurasian steppe. Extensive: modest yield per acre offset by enormous acreage and tiny labor forces."},
+  {t:"Commercial Livestock Production", topic:"5.6", tier:"plus", a:"11 Commercial Livestock Production.mp3",
+   d:"Raising cattle, hogs, poultry, or dairy cows for market sale, ranging from extensive ranching on marginal land to intensive feedlots. It consumes a large share of the world's grain harvest as animal feed."},
+  {t:"Crop Rotation", topic:"5.4", tier:"core", a:"12 Crop Rotation.mp3",
+   d:"Planting different crops in a planned sequence on the same field across successive years. It restores soil nitrogen (especially with legumes), breaks pest and disease cycles, and stands opposite continuous monoculture."},
+  {t:"Deforestation", topic:"5.10", tier:"core", a:"13 Deforestation.mp3",
+   d:"The permanent clearing of forest cover, often for cropland, cattle pasture, or timber. Fastest in tropical rainforests, it drives biodiversity loss, soil erosion, and the release of stored carbon."},
+  {t:"Desertification", topic:"5.10", tier:"core", a:"14 Desertification.mp3",
+   d:"The degradation of productive semiarid land into desert-like conditions through overgrazing, overcultivation, and deforestation, intensified by drought. The Sahel south of the Sahara is the classic case."},
+  {t:"Economic Systems", topic:"5.6", tier:"plus", a:"15 Economic Systems.mp3",
+   d:"The arrangements by which societies produce and distribute goods — subsistence, command, and market systems. Geographers also sort economic activity into primary through quinary sectors, with agriculture in the primary sector."},
+  {t:"Environmental Implications of Agriculture", topic:"5.10", tier:"core", a:"16 Environmental Implications of Agriculture.mp3",
+   d:"Farming reshapes the environment through deforestation, soil erosion and salinization, aquifer depletion, chemical runoff that feeds dead zones, biodiversity loss from monoculture, and greenhouse gas emissions."},
+  {t:"Extensive Subsistence Agriculture", topic:"5.6", tier:"core", a:"17 Extensive Subsistence Agriculture.mp3",
+   d:"Subsistence farming spread across large areas with low labor and capital inputs per acre. Shifting cultivation in tropical forests and pastoral nomadism in dry lands are the two classic forms."},
+  {t:"Extensive vs. Intensive Agriculture", topic:"5.1", tier:"core", a:"18 Extensive vs. Intensive Agriculture.mp3",
+   d:"Extensive agriculture uses lots of land with low inputs per acre (ranching, shifting cultivation); intensive agriculture pours labor and capital into small plots to maximize yield (wet rice, market gardening). The distinction is inputs per unit of land, not farm size."},
+  {t:"Feedlots / CAFOs", topic:"5.6", tier:"plus", a:"19 Feedlots-CAFOs.mp3",
+   d:"Concentrated Animal Feeding Operations confine huge numbers of livestock in small areas on grain diets to fatten them rapidly. Highly intensive and efficient per animal, but they generate concentrated waste, water pollution, and welfare criticism."},
+  {t:"Fertile Crescent", topic:"5.3", tier:"core", a:"20 Fertile Crescent.mp3",
+   d:"The arc of fertile land from the Persian Gulf through Mesopotamia to the Levant — the most famous agricultural hearth, where wheat, barley, sheep, and goats were domesticated roughly 10,000–12,000 years ago."},
+  {t:"Fishing", topic:"5.1", tier:"plus", a:"21 Fishing.mp3",
+   d:"The primary economic activity of capturing wild aquatic species, from artisanal boats to industrial factory trawlers. Overfishing has depleted major fisheries, pushing production toward aquaculture."},
+  {t:"Food Regime", topic:"5.9", tier:"plus", a:"22 Food Regime.mp3",
+   d:"The globally structured system of food production and trade prevailing in a historical era — from the colonial regime supplying raw commodities to Europe to today's corporate regime dominated by transnational agribusiness."},
+  {t:"Food Production vs. Agriculture", topic:"5.1", tier:"plus", a:"23 Food Production vs. Agriculture.mp3",
+   d:"Agriculture is the deliberate cultivation of crops and livestock. Food production is the broader category that also includes hunting, gathering, and fishing, plus the processing and distribution that carry raw farm output to consumers."},
+  {t:"Food Security", topic:"5.11", tier:"core", a:"24 Food Security.mp3",
+   d:"Reliable physical and economic access for all people, at all times, to enough safe and nutritious food for an active, healthy life. Food insecurity usually stems from poverty, conflict, or poor distribution — not an absolute global shortage."},
+  {t:"Forestry", topic:"5.1", tier:"plus", a:"25 Forestry.mp3",
+   d:"Managing and harvesting forests for timber, pulp, and wood products — a primary economic activity ranging from clear-cutting old growth to sustainable-yield plantation management."},
+  {t:"Genetically Modified Organisms (GMOs)", topic:"5.11", tier:"core", a:"26 Genetically Modified Organisms (GMOs).mp3",
+   d:"Organisms whose DNA has been directly engineered for traits like herbicide tolerance, insect resistance, or longer shelf life. Widely grown in the Americas but restricted or labeled in the EU amid disputes over safety, corporate seed control, and ecological risk."},
+  {t:"Geothermal Power", topic:"5.1", tier:"plus", a:"27 Geothermal Power.mp3",
+   d:"Energy tapped from Earth's internal heat via steam or hot-water reservoirs. Renewable and low-emission, but geographically limited to tectonically active places like Iceland, Japan, and New Zealand."},
+  {t:"Globalization of Agriculture", topic:"5.9", tier:"core", a:"28 Globalization of Agriculture.mp3",
+   d:"The integration of farming into worldwide markets: food is grown wherever it is cheapest and shipped to distant consumers, powered by transnational agribusiness, refrigerated transport, and trade agreements."},
+  {t:"Hunting and Gathering", topic:"5.3", tier:"plus", a:"29 Hunting and Gathering.mp3",
+   d:"The pre-agricultural way of life: obtaining food from wild animals and plants rather than cultivation. It supported all humans before roughly 10,000 BCE and survives today only among a few isolated groups."},
+  {t:"Hydroelectric Power", topic:"5.1", tier:"plus", a:"30 Hydroelectric Power.mp3",
+   d:"Electricity generated from flowing water at dams — renewable and emission-free in operation, but it floods farmland and ecosystems, displaces people, and blocks fish migration."},
+  {t:"Industrial Revolution's Effect on Agriculture", topic:"5.4", tier:"core", a:"31 Industrial Revolution's Effect on Agriculture.mp3",
+   d:"The Second Agricultural Revolution applied mechanization (seed drill, mechanical reaper), improved crop rotation, chemical fertilizers, and railroads to farming — raising productivity, feeding growing cities, and freeing rural labor for factories."},
+  {t:"Intensive Subsistence Agriculture", topic:"5.6", tier:"core", a:"32 Intensive Subsistence Agriculture.mp3",
+   d:"Subsistence farming that applies heavy human labor to small plots to maximize yield per acre — the wet-rice systems of densely populated East, South, and Southeast Asia, where double cropping is common."},
+  {t:"Land Survey Patterns", topic:"5.2", tier:"core", a:"33 Land Survey Patterns.mp3",
+   d:"The systems for dividing rural land: metes and bounds (natural landmarks, irregular parcels), township and range (the rectangular grid from the Land Ordinance of 1785), and long lots (narrow strips fronting a river or road)."},
+  {t:"Local Food Production", topic:"5.11", tier:"core", a:"34 Local Food Production.mp3",
+   d:"Food grown and sold nearby through farmers' markets, community-supported agriculture, and farm-to-table outlets. Advocates cite fewer food miles and fresher produce; critics note it cannot match global sourcing's efficiency or year-round supply."},
+  {t:"Luxury Crops", topic:"5.9", tier:"plus", a:"35 Luxury Crops.mp3",
+   d:"Non-essential commodities grown for indulgence rather than nutrition — coffee, tea, cacao, sugar, tobacco. Typically grown on periphery plantations and consumed in the core, echoing colonial economic relationships."},
+  {t:"Maladaptive Diffusion", topic:"5.5", tier:"plus", a:"36 Maladaptive Diffusion.mp3",
+   d:"The spread of an innovation into a place where it is poorly suited to the local environment or economy — like water-hungry Green Revolution seed varieties introduced to drought-prone regions."},
+  {t:"Metallic and Nonmetallic Minerals", topic:"5.1", tier:"plus", a:"37 Metallic and Nonmetallic Minerals.mp3",
+   d:"Metallic minerals are ores yielding metals such as iron, copper, and bauxite. Nonmetallic minerals are building and industrial materials — limestone, sand, phosphate, salt — usually bulky, low-value, and used near where they are quarried."},
+  {t:"Mineral Fuels", topic:"5.1", tier:"plus", a:"38 Mineral Fuels.mp3",
+   d:"Nonrenewable fossil energy resources — coal, petroleum, and natural gas, plus uranium for fission — whose uneven global distribution shapes trade patterns and geopolitics."},
+  {t:"Mining and Quarrying", topic:"5.1", tier:"plus", a:"39 Mining and Quarrying.mp3",
+   d:"Extracting minerals from the Earth by shafts, open pits, or surface quarries. These primary activities are site-specific, often environmentally destructive, and prone to boom-and-bust settlement cycles."},
+  {t:"Mixed and Specialty Crop Farming", topic:"5.6", tier:"core", a:"40 Mixed and Specialty Crop Farming.mp3",
+   d:"Mixed crop/livestock farming grows crops like corn and soybeans mainly to feed animals on the same farm, as in the U.S. Corn Belt. Specialty crop farming concentrates on high-value fruits, nuts, and vegetables suited to particular climates and markets."},
+  {t:"Negative Impacts of the Green Revolution", topic:"5.5", tier:"core", a:"41 Negative Impacts of the Green Revolution.mp3",
+   d:"Green Revolution inputs favored wealthier farmers, deepening inequality and driving land consolidation and rural out-migration. It also depleted aquifers, salinized soils, spread chemical runoff, cut crop diversity — and largely bypassed Sub-Saharan Africa."},
+  {t:"Nuclear Energy", topic:"5.1", tier:"plus", a:"42 Nuclear Energy.mp3",
+   d:"Electricity from uranium fission — greenhouse-gas-free in operation and enormously energy-dense, but dogged by radioactive waste storage, high capital costs, and accident fears like Chernobyl and Fukushima."},
+  {t:"Organic Agriculture", topic:"5.11", tier:"core", a:"43 Organic Agriculture.mp3",
+   d:"Farming without synthetic fertilizers, pesticides, herbicides, or GMOs, relying instead on rotation, composting, manure, and biological pest control. It earns premium prices and cuts chemical pollution but yields less per acre."},
+  {t:"Origins of Agriculture", topic:"5.3", tier:"core", a:"44 Origins of Agriculture.mp3",
+   d:"Agriculture arose independently in several hearths roughly 10,000–12,000 years ago: the Fertile Crescent, East Asia, Sub-Saharan Africa, Mesoamerica, and the Andes. Carl Sauer argued Southeast Asia pioneered vegetative planting before seed agriculture."},
+  {t:"Pastoralism / Nomadic Herding", topic:"5.1", tier:"core", a:"45 Pastoralism-Transhumance.mp3",
+   d:"Extensive subsistence herding of cattle, sheep, goats, camels, or yaks across arid, semiarid, and mountainous lands too dry or rugged for crops. Herders move with their animals rather than settling on fixed fields."},
+  {t:"Petroleum", topic:"5.1", tier:"plus", a:"46 Petroleum.mp3",
+   d:"The liquid fossil fuel refined into gasoline, diesel, plastics, and agricultural chemicals. Its concentration around the Persian Gulf gives it outsized geopolitical weight — and it powers both tractors and long-distance food transport."},
+  {t:"Primary Economic Activities", topic:"5.1", tier:"plus", a:"47 Primary Economic Activities.mp3",
+   d:"Activities that extract or harvest products directly from the Earth — agriculture, fishing, forestry, mining, quarrying. They dominate employment in the least developed countries and shrink as economies industrialize."},
+  {t:"Primary Economic Activities Besides Agriculture", topic:"5.1", tier:"plus", a:"48 Primary Economic Activities Besides Agriculture.mp3",
+   d:"The non-farming extractive activities: fishing, forestry, hunting and gathering, mining, quarrying, and fuel extraction. Like farming, they are tied to where natural resources occur and yield raw materials processed elsewhere."},
+  {t:"Resource Terminology", topic:"5.1", tier:"plus", a:"49 Resource Terminology.mp3",
+   d:"Resources are renewable (replenished within a human lifespan) or nonrenewable (fixed stock). A reserve is the portion of a known deposit that is currently economical to extract — so reserves grow or shrink with price and technology."},
+  {t:"Rural Settlement Types", topic:"5.2", tier:"core", a:"50 Rural Settlement Types.mp3",
+   d:"Clustered (nucleated) settlements bunch homes around a central point like a church or well; dispersed settlements scatter isolated farmsteads, as under township and range; linear settlements string along roads or rivers."},
+  {t:"Rural Settlements", topic:"5.2", tier:"core", a:"51 Rural Settlements.mp3",
+   d:"Low-density settlements outside urbanized areas, economically tied to the surrounding land. Their form, size, and spacing reflect survey systems, terrain, water availability, and agricultural type."},
+  {t:"Shifting Cultivation / Slash-and-Burn", topic:"5.1", tier:"core", a:"52 Shifting Cultivation-Slash-and-Burn-Swidden.mp3",
+   d:"Extensive subsistence farming of tropical forests: clear a plot, burn the vegetation to release nutrients into poor soil, farm it a few years, then move on and let it lie fallow. The plot is a swidden (milpa, ladang); sustainable only at low population densities."},
+  {t:"The Boserup Hypothesis", topic:"5.5", tier:"plus", a:"53 The Boserup Hypothesis.mp3",
+   d:"Ester Boserup's counter to Malthus: population growth drives agricultural intensification — shorter fallows, more labor, new techniques — so food supply expands to meet need. Necessity becomes the mother of invention."},
+  {t:"The Green Revolution", topic:"5.5", tier:"core", a:"54 The Green Revolution.mp3",
+   d:"The mid-20th-century diffusion of high-yield seed varieties (Norman Borlaug's dwarf wheat, IR8 \"miracle rice\"), chemical fertilizers, pesticides, irrigation, and machinery to the developing world — dramatically raising cereal yields and helping India reach grain self-sufficiency."},
+  {t:"Transhumance", topic:"5.6", tier:"plus", a:"55 Transhumance.mp3",
+   d:"The seasonal movement of herds between fixed pastures — up to mountain meadows in summer, back to lowland valleys in winter — along regular routes, unlike fully nomadic pastoralism."},
+  {t:"Transportation and Agriculture", topic:"5.8", tier:"core", a:"56 Transportation and Agriculture.mp3",
+   d:"Railroads, refrigeration, trucking, and containerization progressively freed farming from the constraint of distance to market — flattening von Thünen's rings and letting regions specialize by climate and soil instead of proximity."},
+  {t:"Tropical Plantations", topic:"5.6", tier:"core", a:"57 Tropical Plantations.mp3",
+   d:"Large commercial estates in tropical periphery regions specializing in one export crop — coffee, sugar, bananas, rubber, palm oil — for core markets. Colonial in origin, dependent on cheap local labor, and vulnerable to single-commodity price shocks."},
+  {t:"Urban Sprawl and Agriculture", topic:"5.11", tier:"core", a:"58 Urban Sprawl and Agriculture.mp3",
+   d:"Low-density development on the urban fringe paves over prime farmland and inflates land values and taxes until farming is unprofitable — prompting greenbelts, urban growth boundaries, and farmland preservation programs."},
+  {t:"Urban Agriculture", topic:"5.11", tier:"core", a:"59 Urban Agriculture.mp3",
+   d:"Growing food inside cities on vacant lots, rooftops, community gardens, and vertical or hydroponic farms. It shortens supply chains and serves food deserts, but cannot supply a city's staple calories at scale."},
+  {t:"Wind Farms", topic:"5.1", tier:"plus", a:"60 Wind Farms.mp3",
+   d:"Clusters of turbines converting moving air into electricity. The land between turbines can still be farmed or grazed and leases pay rural landowners, though intermittency, noise, and viewshed objections persist."},
+  {t:"von Thünen Model", topic:"5.8", tier:"core", a:"61 von Thünen Model.mp3",
+   d:"Johann Heinrich von Thünen's 1826 model of rural land use around a single market on a uniform plain: concentric rings of market gardening/dairy, forest, grain, then ranching, sorted by transport cost and perishability."},
+  {t:"von Thünen Results", topic:"5.8", tier:"core", a:"62 von Thünen Results.mp3",
+   d:"The model's engine is bid-rent: profit falls with distance as transport costs rise, so whichever land use can outbid the others claims each ring. Real rings are warped by rivers, roads, climate, competing markets, and refrigeration."},
+  /* CED-essential concepts not in the recorded glossary (no audio) */
+  {t:"Bid-Rent Theory", topic:"5.6", tier:"core", a:null,
+   d:"The principle that land value declines with distance from the market, so the users who profit most from access outbid everyone else for close-in land. It explains why expensive near-market land is farmed intensively and cheap distant land extensively."},
+  {t:"Columbian Exchange", topic:"5.3", tier:"core", a:null,
+   d:"The transatlantic transfer of crops, animals, people, and diseases after 1492 — potatoes and maize to the Old World; wheat, horses, and cattle to the Americas. A landmark global diffusion of agricultural species."},
+  {t:"Monoculture / Monocropping", topic:"5.6", tier:"core", a:null,
+   d:"Planting a single crop on the same land year after year. It maximizes efficiency and machine use in commercial farming but exhausts soil nutrients, invites pests, and erodes biodiversity."},
+  {t:"Commodity Chain", topic:"5.7", tier:"core", a:null,
+   d:"The linked sequence of stages carrying an agricultural good from farm inputs through growing, processing, distribution, and retail to the consumer — increasingly global in reach and corporate in control."},
+  {t:"Economies of Scale", topic:"5.7", tier:"core", a:null,
+   d:"Cost advantages gained by producing at larger volume — spreading a half-million-dollar combine over thousands of acres. They push farms to grow ever bigger and help large operations replace small family farms."},
+  {t:"Market Gardening", topic:"5.1", tier:"core", a:null,
+   d:"Intensive commercial production of fruits and vegetables for nearby urban markets, also called truck farming. High-value, perishable crops raised on small, expensive plots close to consumers."},
+  {t:"Mediterranean Agriculture", topic:"5.1", tier:"core", a:null,
+   d:"Farming of hot-dry-summer, mild-wet-winter climates — the Mediterranean rim, California, central Chile — producing grapes, olives, figs, citrus, and winter grains as high-value specialty crops for commercial markets."},
+  {t:"Ranching", topic:"5.1", tier:"core", a:null,
+   d:"Extensive commercial grazing of livestock over vast semiarid lands, as in the American West, the Pampas, and the Australian Outback. Low output per acre made profitable by huge acreage and minimal labor."},
+  {t:"Terracing", topic:"5.10", tier:"core", a:null,
+   d:"Carving stair-step fields into hillsides to create flat, water-holding land for crops (often wet rice) and to slow erosion — an ancient, labor-intensive alteration of the landscape from the Philippines to the Andes."},
+  {t:"Soil Salinization", topic:"5.10", tier:"core", a:null,
+   d:"The buildup of salts in topsoil as irrigation water evaporates in dry climates, eventually poisoning the land for crops. A major long-term consequence of irrigated agriculture in arid regions."},
+  {t:"Food Desert", topic:"5.11", tier:"core", a:null,
+   d:"An area — often a low-income urban neighborhood or remote rural district — with little access to affordable, fresh, nutritious food, leaving residents reliant on convenience stores and fast food."},
+  {t:"Women in Agriculture", topic:"5.12", tier:"core", a:null,
+   d:"In much of the developing world women perform a large share of subsistence farm labor yet rarely hold land title or credit; in commercial systems their roles shift toward processing and distribution. The gender division of farm work varies sharply by region and type of production."}
+  ],
+
+  VIDEOS: [
+  {file:"videos/APHUG Unit 5 Agriculture.mp4",
+   title:"Video 1 · Unit 5 Expedition Briefing — The Spatial Evolution of Agriculture",
+   blurb:"Watch first: the whole unit in eight minutes — hearths and revolutions, settlement and survey patterns, von Thünen, global food systems, and the consequences of it all.",
+   quiz:[
+    {q:"What \"wild fun fact\" does the video share about the world before the Columbian Exchange?",
+     o:["There was no wheat in the Fertile Crescent","There were zero tomatoes in Italy and zero potatoes in Ireland","Rice had not yet reached Asia","Coffee was grown only in Brazil"], a:1},
+    {q:"According to the video, the Second Agricultural Revolution's new technology freed people up to:",
+     o:["Migrate to tropical plantations","Go work in factories","Become nomadic herders","Practice shifting cultivation"], a:1},
+    {q:"The video says a farmer on expensive land right next to a market must use intensive practices in order to:",
+     o:["Qualify for government subsidies","Squeeze every single ounce of yield out of a tiny plot","Avoid paying any transport costs","Let the land recover in fallow"], a:1},
+    {q:"Which survey method does the video describe as \"narrow river-access slices\"?",
+     o:["Metes and bounds","Township and range","The long lot system","The rectangular grid"], a:2},
+    {q:"The video's example of why dairy had to be located near the market involves:",
+     o:["Transporting milk by slow, horse-drawn cart before refrigeration existed","Cheese factories in the outermost ring","Government milk quotas","Cows refusing to be moved"], a:0},
+    {q:"The video defines soil salinization as:",
+     o:["The buildup of toxic salts in the soil","The loss of topsoil to wind erosion","The flooding of coastal farmland","The overuse of organic compost"], a:0},
+    {q:"Which of these is named in the video as a reason real-world patterns don't perfectly match von Thünen's neat rings?",
+     o:["Modern refrigerated trucking","The abolition of central markets","Universal adoption of crop rotation","Declining world population"], a:0}
+   ]},
+  {file:"videos/(Content)_Patterns_of_Agriculture.mp4",
+   title:"Video 2 · Patterns of Agriculture — Content Deep Dive",
+   blurb:"Watch second: the content up close — Whittlesey's regions, subsistence vs. commercial data, bid-rent and von Thünen, agribusiness, and the global system under stress.",
+   quiz:[
+    {q:"How does the video define agriculture at its core?",
+     o:["The deliberate modification of Earth's surface through cultivating plants and rearing animals","Any activity that produces food, including hunting","The industrial processing of raw food","The international trade of crops"], a:0},
+    {q:"How many main agricultural regions did geographer Derwent Whittlesey map?",
+     o:["5","7","11","15"], a:2},
+    {q:"The video contrasts intensive subsistence farming in East and South Asia with which practice in the drier American West and Central Asia?",
+     o:["Market gardening","Livestock ranching","Plantation agriculture","Aquaculture"], a:1},
+    {q:"What comparison does the video give for average commercial farm size?",
+     o:["50 hectares in the U.S. vs. 10 in South Asia","178 hectares in the U.S. vs. just 1 in South Asia","500 hectares in the U.S. vs. 20 in South Asia","The same size everywhere"], a:1},
+    {q:"In the bid-rent example, which high-value crop does the video say belongs near the city instead of \"space-hogging\" wheat?",
+     o:["Corn","Strawberries","Rice","Soybeans"], a:1},
+    {q:"In the von Thünen model as presented, the second ring historically held:",
+     o:["Dairy farms","Heavy woodlots, because transporting timber is hugely expensive","Livestock grazing","Market gardens"], a:1},
+    {q:"The export data in the video shows immense agricultural volume flowing primarily from:",
+     o:["Europe to Africa","The Western Hemisphere over to Europe and Asia","Asia to South America","Africa to North America"], a:1}
+   ]}
+  ],
+
+  stage1: {
+    target: "I can define Unit 5 vocabulary and identify farming systems, settlement and survey patterns, and the three agricultural revolutions.",
+    blurb: "Flashcards, blitz rounds, and sorting games to stock your toolkit with the vocabulary of farming systems, surveys, and revolutions.",
+    lineup: {
+      title: "Farming System Lineup", icon: "🌍",
+      intro: "Six great farming systems have lined up for inspection. Match each system to the climate zone, intensity, and economic purpose that define it.",
+      items: [
+        {p:"Shifting cultivation", props:"Tropical rainforest climate · extensive · subsistence", use:"Burn a swidden, farm it a few years, move on"},
+        {p:"Pastoral nomadism", props:"Arid and semiarid drylands · extensive · subsistence", use:"Herds on the move across land too dry to plow"},
+        {p:"Intensive subsistence (wet rice)", props:"Humid monsoon Asia · intensive · subsistence", use:"Paddies, terraces, double cropping, enormous labor"},
+        {p:"Plantation agriculture", props:"Tropical coastal periphery · intensive · commercial", use:"One export crop — sugar, bananas, palm oil — bound for the core"},
+        {p:"Commercial grain farming", props:"Semiarid mid-latitude interiors · extensive · commercial", use:"Wheat oceans of the Great Plains and the steppes"},
+        {p:"Mediterranean agriculture", props:"Hot dry summers, mild wet winters · intensive · commercial", use:"Grapes, olives, and citrus on the sunny coastal rim"}
+      ]
+    },
+    sortRounds: [
+      {title:"Intensive or Extensive?", bins:["Intensive","Extensive"], items:[
+        ["Market gardening of vegetables",0],["Wet-rice paddy farming",0],["A Kansas cattle feedlot",0],["A banana plantation",0],
+        ["Shifting cultivation in the Amazon",1],["Ranching in the Outback",1],["Nomadic herding in the Sahel",1],["Great Plains wheat farming",1]]},
+      {title:"Clustered, Dispersed, or Linear?", bins:["Clustered","Dispersed","Linear"], items:[
+        ["A village bunched around a church and a well",0],["Isolated Iowa farmsteads, each amid its own fields",1],
+        ["Houses strung along a river road",2],["Fields radiating out from a central hamlet",0],
+        ["Farms spread evenly under township and range",1],["Ribbon farms lining the St. Lawrence River",2],
+        ["Homes packed together for defense and shared services",0],["A settlement stretched thin along a rail line",2]]},
+      {title:"Which survey system drew this landscape?", bins:["Metes and bounds","Township and range","Long lot"], items:[
+        ["Boundaries running from a boulder to an oak tree to a creek",0],["Colonial-era farm parcels in the eastern United States",0],
+        ["A perfect grid of one-square-mile sections",1],["The system created by the Land Ordinance of 1785",1],
+        ["Narrow ribbon farms all touching the river",2],["French-settled Quebec and Louisiana",2],
+        ["Iowa's checkerboard seen from an airplane window",1],["Irregular, oddly shaped parcels that invite boundary disputes",0]]},
+      {title:"Which agricultural revolution?", bins:["First (Neolithic)","Second","Green Revolution"], items:[
+        ["Domestication of wheat in the Fertile Crescent",0],["Jethro Tull's seed drill",1],
+        ["Norman Borlaug's dwarf wheat",2],["IR8 \"miracle rice\"",2],
+        ["The mechanical reaper and railroad grain cars",1],["The first herding of sheep and goats",0],
+        ["Norfolk four-course crop rotation",1],["Fertilizer-plus-irrigation packages in 1960s India",2]]}
+    ],
+    oddSets: [
+      {items:["Wheat","Barley","Sheep","Potatoes"], odd:3, why:"Potatoes were domesticated in the Andes hearth — wheat, barley, and sheep all come from the Fertile Crescent."},
+      {items:["Shifting cultivation","Nomadic herding","Ranching","Market gardening"], odd:3, why:"Market gardening is INTENSIVE — high inputs on small plots. The other three are extensive practices spread across large areas."},
+      {items:["Metes and bounds","Township and range","Long lot","Transhumance"], odd:3, why:"Transhumance is a seasonal herding practice; the other three are land SURVEY systems that divide rural property."},
+      {items:["Seed drill","Mechanical reaper","Norfolk crop rotation","IR8 miracle rice"], odd:3, why:"IR8 is a Green Revolution high-yield variety; the others are Second Agricultural Revolution innovations."},
+      {items:["Coffee","Tea","Cacao","Wheat"], odd:3, why:"Wheat is a staple food crop. Coffee, tea, and cacao are luxury crops — grown for indulgence, mostly on periphery plantations for core consumers."},
+      {items:["Clustered","Dispersed","Linear","Monoculture"], odd:3, why:"Monoculture is a cropping practice (one crop repeatedly), not a rural settlement pattern like the other three."},
+      {items:["Dairying","Market gardening","Feedlots","Commercial grain farming"], odd:3, why:"Commercial grain farming is EXTENSIVE — vast acreage, low inputs per acre. The other three are intensive operations."},
+      {items:["Soil salinization","Desertification","Deforestation","Double cropping"], odd:3, why:"Double cropping is an intensification technique for raising output; the other three are environmental consequences of agriculture."},
+      {items:["Community-supported agriculture","Farmers' market","Organic co-op","CAFO"], odd:3, why:"A CAFO is industrial-scale confinement feeding; the other three belong to local and alternative food movements."},
+      {items:["Fertile Crescent","Indus River Valley","Mesoamerica","Great Plains"], odd:3, why:"The Great Plains are a modern commercial grain region — the other three are ancient hearths of plant and animal domestication."},
+      {items:["Bid-rent","Transport cost","Perishability","Carl Sauer"], odd:3, why:"Carl Sauer studied agricultural origins and hearths. The other three are the working parts of von Thünen's land-use logic."},
+      {items:["High-yield seeds","Chemical fertilizers","Expanded irrigation","Enclosure movement"], odd:3, why:"The enclosure movement consolidated open fields during the Second Agricultural Revolution; the other three form the Green Revolution package."}
+    ]
+  },
+
+  stage2: {
+    target: "I can classify farming systems by intensity and purpose, attribute innovations to the correct agricultural revolution, and apply concepts like bid-rent and crop rotation to real farm decisions.",
+    blurb: "Advise farms, classify farming systems, date the revolutions, and defend short answers before the cold AP reader.",
+    scenarios: {
+      title: "Advise the Farm", icon: "🚜",
+      intro: "Farmers, agribusinesses, and ministries bring you their toughest decisions. Pick the advice that applies the right Unit 5 concept.",
+      bank: [
+        {sc:"A dairy farmer 10 km from a booming city watches her land value triple. Property taxes now eat most of what the milk earns. What does bid-rent theory say she should do?",
+         opts:["Shift to a higher-value intensive use like market gardening — or sell to a use that can outbid dairying for that location","Expand the pasture, since cattle always win near cities","Convert to extensive wheat farming to cut costs","Leave the land idle until prices come back down"], ans:0,
+         why:"Bid-rent theory says the use that profits most per acre claims land near the market. When land costs soar, only high-value intensive uses (vegetables, nurseries, housing) can pay the rent — low-value-per-acre wheat would lose even more."},
+        {sc:"A Corn Belt farmer has planted continuous corn for 15 years. Yields are sliding, rootworm is entrenched, and fertilizer bills keep climbing. What's the classic remedy?",
+         opts:["Apply even more nitrogen fertilizer each spring","Rotate corn with soybeans and other crops to restore nitrogen and break the pest cycle","Retire the whole farm into permanent fallow","Switch to extensive cattle ranching"], ans:1,
+         why:"Crop rotation — especially with nitrogen-fixing legumes like soybeans — rebuilds fertility and starves pests that depend on one host crop. It attacks the cause; more fertilizer only masks the symptom of continuous monoculture."},
+        {sc:"A poultry company is tired of unreliable chick suppliers, feed price swings, and processing bottlenecks. It wants control of every step from egg to supermarket shelf. What strategy is it pursuing?",
+         opts:["Vertical integration — owning hatcheries, feed mills, grow-out contracts, processing, and distribution","Crop rotation across its facilities","Converting to subsistence production","Shifting to the long lot survey system"], ans:0,
+         why:"Owning every link of the commodity chain is vertical integration, the signature move of modern agribusiness. It captures profit at each stage and shields the firm from supplier and price uncertainty."},
+        {sc:"A highland farming cooperative in a tropical periphery country has tiny plots, cheap labor, and a cool wet climate. It wants the highest export revenue per acre. What should you suggest?",
+         opts:["Extensive commercial wheat for the world market","A luxury crop like shade-grown, fair-trade coffee aimed at core-country consumers","Cattle ranching for beef exports","Draining the slopes for irrigated cotton"], ans:1,
+         why:"Luxury crops such as coffee earn far more per acre than staples, suit tropical highlands, and reward labor-intensive quality — and fair-trade certification captures more of the commodity chain's value for the growers."},
+        {sc:"A coastal village's wild fish catch has collapsed from decades of overfishing, but demand for seafood keeps rising. What production shift matches the global trend?",
+         opts:["Send boats farther into other countries' waters","Develop aquaculture — raising fish and shellfish in managed pens and ponds","Abandon seafood for commercial grain farming","Wait for wild stocks to recover on their own"], ans:1,
+         why:"Aquaculture is the world's response to depleted wild fisheries and now supplies about half of consumed seafood. The advice should come with caveats, though: concentrated waste, disease transfer, and habitat loss need managing."},
+        {sc:"A developing country's agriculture ministry must double staple yields within a decade on its irrigated river plains. Which package matches the historical precedent — and what warning comes with it?",
+         opts:["Green Revolution inputs — high-yield seeds, fertilizers, pesticides, irrigation — with warnings about input costs squeezing poor farmers and chemicals degrading land","A return to shifting cultivation with longer fallows","Immediate conversion to organic-only methods","Replacing crops with export-oriented ranching"], ans:0,
+         why:"This is exactly what Mexico and India did with Borlaug's varieties — yields soared. But the honest advisor cites the record: inputs favor wealthier farmers, aquifers drain, soils salinize, and monoculture erodes crop diversity."},
+        {sc:"Herding families on the Sahel fringe notice their pasture is thinning to dust as herds grow and rains fail. What advice targets the process at work?",
+         opts:["Enlarge herds to compensate for weaker animals","Rotate grazing areas and limit herd sizes to halt overgrazing before desertification becomes irreversible","Plow the pasture for continuous grain cropping","Drill more wells so herds can stay put year-round"], ans:1,
+         why:"Overgrazing on marginal semiarid land is the classic driver of desertification. Rotational grazing and smaller herds let vegetation recover; more animals, more plowing, or permanent concentration around wells would accelerate the loss."},
+        {sc:"A third-generation vegetable farm on the metro fringe gets a developer's buyout offer. The family wants to keep farming but can barely pay rising taxes. Which option keeps the farm alive?",
+         opts:["Sell now — farmland on the fringe always disappears eventually","Enroll in a farmland preservation program or agricultural easement, and pivot to high-value direct sales like a CSA and farm stand","Switch to extensive grain to lower labor costs","Stop investing and farm the land until taxes force a sale"], ans:1,
+         why:"Preservation programs and easements cut the tax burden and legally shield land from sprawl, while CSAs and direct marketing capture retail-level prices — the intensive, high-value strategy bid-rent demands at the urban fringe."}
+      ],
+      aiPrompt: "Invent ONE fresh AP Human Geography Unit 5 'Advise the Farm' scenario: a farmer, agribusiness, or agriculture ministry faces a realistic land-use or production decision, and exactly one answer choice correctly applies a Unit 5 concept (bid-rent location choice, crop rotation, vertical integration, luxury crops, aquaculture, Green Revolution inputs, combating desertification, farmland preservation, food deserts, etc.). Distractors must be plausible but clearly weaker."
+    },
+    classifier: {
+      title: "Four-Quadrant Farm Classifier", icon: "🧭",
+      intro: "Every farming system lands in one of four quadrants: intensity (inputs per acre) crossed with purpose (feeding the household vs. selling for profit). Classify each one.",
+      labels: ["Intensive subsistence","Extensive subsistence","Intensive commercial","Extensive commercial"],
+      bank: [
+        {r:"Wet-rice paddy farming in the Mekong Delta, feeding the farm household", a:0,
+         why:"Enormous labor poured into tiny plots (intensive), with the harvest eaten at home (subsistence) — the classic intensive subsistence system of monsoon Asia."},
+        {r:"Cattle stations spanning thousands of square kilometers of the Australian Outback, selling beef abroad", a:3,
+         why:"Vast land, few workers, low output per acre — extensive — and the beef is sold for profit — commercial."},
+        {r:"Greenhouses of tomatoes and lettuce ringing a major city, sold at urban markets", a:2,
+         why:"Market gardening: heavy capital and labor on small, expensive near-market land (intensive) to sell perishables for profit (commercial)."},
+        {r:"A family in the Amazon interior burning a forest plot, farming it three years, then moving on", a:1,
+         why:"Shifting cultivation uses huge areas of forest over time with minimal inputs per acre — extensive — to feed the household — subsistence."},
+        {r:"A 40,000-head cattle feedlot in Kansas fattening steers on grain", a:2,
+         why:"A CAFO crams maximum output into minimal space with massive capital inputs — intensive — and sells every animal — commercial."},
+        {r:"Camel and goat herders moving with the seasons along the Sahara's edge, living off their animals", a:1,
+         why:"Pastoral nomadism spreads herds across enormous marginal drylands (extensive) to sustain the herding families themselves (subsistence)."},
+        {r:"Wheat monoculture across 5,000 acres of Saskatchewan, run by three people and huge machines", a:3,
+         why:"Commercial grain farming is the textbook extensive commercial type: low yield per acre, giant acreage, tiny labor force, all output sold."},
+        {r:"A Honduran banana plantation shipping its entire crop to U.S. supermarkets", a:2,
+         why:"Plantations concentrate labor and capital on a single high-value export crop — intensive in inputs, entirely commercial in purpose."},
+        {r:"Terraced hillside rice plots in Java grown to feed the village", a:0,
+         why:"Terracing embodies intensification — massive labor to wring flat farmland from slopes — and the rice feeds the growers: intensive subsistence."},
+        {r:"A dairy operation just outside Amsterdam supplying fresh milk daily", a:2,
+         why:"Dairying near urban markets is intensive (constant labor, capital, perishable output) and commercial (milk is sold, not consumed on-farm)."},
+        {r:"Transhumant goat herding in the Zagros Mountains, sustaining the herding families", a:1,
+         why:"Seasonal movement between sparse mountain and valley pastures is extensive land use, and the animals feed the households — extensive subsistence."},
+        {r:"Sheep grazing across vast Patagonian estancias for the export wool market", a:3,
+         why:"Like ranching everywhere, it is extensive — huge marginal acreage, low inputs per acre — and the wool is sold internationally: commercial."},
+        {r:"A Bangladeshi family double-cropping vegetables and rice on a half-hectare plot for their own table", a:0,
+         why:"Double cropping a tiny plot with constant hand labor is intensification at its purest, and home consumption makes it subsistence."}
+      ],
+      aiPrompt: "Invent ONE new farming vignette for AP Human Geography Unit 5 that clearly belongs to exactly one quadrant of intensive/extensive crossed with subsistence/commercial. Name a real region and practice (e.g., market gardening, ranching, wet rice, shifting cultivation, plantation, feedlot, nomadic herding)."
+    },
+    binary: {
+      title: "Which Revolution Was That?", icon: "⏳",
+      intro: "Three great waves transformed farming: the First (Neolithic) Revolution of domestication, the Second Revolution of mechanization and rotation, and the Green Revolution of high-yield science. File each innovation under the wave that produced it.",
+      choices: ["First (Neolithic) Revolution","Second Agricultural Revolution","Green Revolution (Third)"],
+      bank: [
+        {ev:"Farmers in the Fertile Crescent select and replant the plumpest wild wheat and barley seeds, year after year, until the plants depend on humans.", q:"Which revolution?", a:0,
+         why:"That is domestication itself — the First (Neolithic) Agricultural Revolution, roughly 10,000–12,000 years ago, when cultivation replaced gathering."},
+        {ev:"Jethro Tull's seed drill plants seeds at uniform depth in tidy rows instead of scattering them by hand.", q:"Which revolution?", a:1,
+         why:"The seed drill is a signature Second Agricultural Revolution machine — 18th-century British mechanization that raised yields alongside improved rotation."},
+        {ev:"Norman Borlaug's short-stemmed dwarf wheat lets Mexican and Indian fields carry heavy grain heads without collapsing, and harvests multiply.", q:"Which revolution?", a:2,
+         why:"Borlaug's high-yield varieties are the emblem of the Green Revolution — mid-20th-century plant science diffused to the developing world."},
+        {ev:"Bt corn is engineered with a bacterial gene so the plant produces its own insecticide.", q:"Which revolution?", a:2,
+         why:"Direct genetic engineering (GMOs) belongs to the Green Revolution's ongoing third wave of biotechnology — beyond what conventional crossbreeding could do."},
+        {ev:"The mechanical reaper harvests in hours what took crews days, and railroads whisk the grain to industrial cities.", q:"Which revolution?", a:1,
+         why:"Mechanized harvesting plus rail transport is the Second Agricultural Revolution — the same wave that fed factory workers and fueled urbanization."},
+        {ev:"Early rice farmers carve stair-step terraces into hillsides to hold water and create flat cropland.", q:"Which revolution?", a:0,
+         why:"Terracing is an ancient intensification technique from the first agricultural era — millennia before machines or engineered seeds."},
+        {ev:"Tens of thousands of hogs are raised in climate-controlled confinement barns and fed precisely formulated grain rations.", q:"Which revolution?", a:2,
+         why:"CAFOs are industrialized third-wave agriculture — the Green Revolution era's capital-intensive, science-driven maximization of output per animal."},
+        {ev:"British landlords consolidate scattered open-field strips into fenced private farms, displacing smallholders but enabling efficient rotation.", q:"Which revolution?", a:1,
+         why:"The enclosure movement reorganized land tenure during the Second Agricultural Revolution, clearing the way for rotation, breeding, and machinery."}
+      ]
+    },
+    sa: [
+      {q:"Explain how climate shapes agricultural practice by comparing farming in a Mediterranean climate with farming in a tropical rainforest climate.",
+       pts:["Identifies a Mediterranean practice tied to its climate (grapes, olives, citrus, winter grains thriving on hot dry summers and mild wet winters)","Identifies a rainforest practice tied to its climate (shifting cultivation or plantations coping with heavy rain and nutrient-poor, leached soils)","Explicitly states the causal link: the physical environment constrains or enables what can be grown and how"], lo:"PSO-5.A"},
+      {q:"Describe how a metes-and-bounds landscape differs visually from a township-and-range landscape, and explain what causes the difference.",
+       pts:["Describes metes and bounds: irregular parcels bounded by natural features (streams, trees, rocks), typical of the eastern U.S.","Describes township and range: a uniform rectangular grid of square sections from the Land Ordinance of 1785, typical west of the Appalachians","Explains the cause: the survey system used to divide the land imprints its geometry on fields, roads, and settlement"], lo:"PSO-5.B"},
+      {q:"Using one crop that crossed each direction, explain how the Columbian Exchange transformed diets on two continents.",
+       pts:["Names a crop moving from the Americas to the Old World (potatoes, maize, tomatoes, cacao) with its dietary impact (e.g., potatoes fueling European population growth)","Names a species moving from the Old World to the Americas (wheat, cattle, horses, sugar) with its impact","Frames the exchange as diffusion that globalized formerly regional crops and animals"], lo:"SPS-5.A/B"},
+      {q:"Explain how the Second Agricultural Revolution helped make the Industrial Revolution possible.",
+       pts:["Identifies Second Revolution advances (mechanization like the seed drill or reaper, crop rotation, selective breeding, fertilizers, rail transport)","States the demographic result: larger, better-fed populations and longer life expectancies","Completes the chain: surplus food and displaced farm labor supplied workers for urban factories"], lo:"SPS-5.C"},
+      {q:"Explain one positive and one negative consequence of the Green Revolution for a developing country such as India.",
+       pts:["Positive: dramatically higher cereal yields, grain self-sufficiency, famine averted, cheaper food","Negative: environmental damage (aquifer depletion, salinization, chemical runoff, lost crop diversity) OR social harm (input costs favoring wealthy farmers, land consolidation, rural out-migration)","Ties both consequences specifically to Green Revolution technology (high-yield seeds, chemicals, irrigation, machinery)"], lo:"SPS-5.D"},
+      {q:"Trace a commodity chain: pick one breakfast item and explain the links connecting its production to your table, then explain why such chains are called global.",
+       pts:["Names a plausible item and at least three chain links (inputs/growing → processing → distribution/retail → consumer)","Locates links in different places or countries (e.g., coffee grown in Colombia, roasted and retailed in the U.S.)","Explains globalization of the chain: specialization, transport technology, and trade let each stage locate where costs are lowest"], lo:"PSO-5.C"}
+    ]
+  },
+
+  stage3: {
+    target: "I can analyze the von Thünen model and Green Revolution data to explain how transport costs, technology, and policy organize agricultural space — and where the models break down.",
+    blurb: "Read von Thünen's rings and a Green Revolution choropleth like an analyst, then track a metro region's warping rings across 170 years.",
+    frqs: [
+      {id:"rings", title:"FRQ 1 · The Isolated State", icon:"⭕",
+       intro:"The diagram shows an economic model of rural land use published in 1826: a single market city on a flat, featureless plain with uniform soil and climate, one mode of transportation (horse and wagon), and profit-seeking farmers.",
+       stim:{type:"rings", title:"Rural land use around an isolated market city",
+         rings:[{label:"Central market city",color:"R"},{label:"Market gardening & dairying",color:"G"},{label:"Forest (fuel & timber)",color:"g"},{label:"Grains & field crops",color:"m"},{label:"Livestock ranching / grazing",color:"o"}],
+         caption:"Beyond the outermost ring, land lies unused — too far from market for any farming to profit."},
+       stimDesc:"A von Thünen concentric-ring diagram: a central market city surrounded, in order, by (1) market gardening and dairying, (2) forest for fuel and timber, (3) grains and field crops, and (4) livestock ranching, with wilderness beyond.",
+       parts:[
+        {k:"A", q:"Identify the model shown and describe ONE assumption it makes about the landscape or economy.",
+         pt:"Names the von Thünen model AND states one assumption: isotropic/featureless plain, uniform soil and climate, single central market, one transport mode, or rational profit-maximizing farmers."},
+        {k:"B", q:"Explain why market gardening and dairying occupy the ring closest to the city.",
+         pt:"Perishability plus transport cost: milk and vegetables spoil quickly (no refrigeration in 1826) and are heavy/costly to haul, so they must minimize distance to market to remain sellable and profitable."},
+        {k:"C", q:"Explain why forest occupied the second ring in the original model, and why that surprises modern readers.",
+         pt:"Wood was the era's constantly needed fuel and building material and is extremely heavy and bulky — high transport cost per value — so it earned a near-market ring; moderns expect crops there because wood no longer dominates energy needs."},
+        {k:"D", q:"Using bid-rent theory, explain how the model determines which land use occupies each ring.",
+         pt:"Each use's location rent = revenue minus production and transport costs; transport cost rises with distance, and the use that can pay the most (outbid others) at a given distance claims that ring — high-value/high-transport-cost uses win near the market."},
+        {k:"E", q:"Explain why extensive livestock ranching can profitably occupy the outermost ring.",
+         pt:"Ranching needs vast cheap land (extensive, low output per acre), tolerates distance because animals can be walked/driven to market, and products are less perishable — so it thrives where land rent is lowest."},
+        {k:"F", q:"Explain how ONE modern transportation or technological change has distorted the model's predictions.",
+         pt:"Refrigerated trucks/railcars/container ships (time-space compression) let perishables travel far, flattening or stretching rings; also acceptable: highways stretching rings into corridors, or cheap energy replacing the forest ring — change plus its spatial effect required."},
+        {k:"G", q:"Describe how a von Thünen-like pattern can still be observed at the scale of a modern metropolitan region or country.",
+         pt:"Nearest cities: high-value intensive uses (market gardens, nurseries, dairies); farther out: grain and field crops; farthest: ranching — e.g., U.S. dairy belt near the northeastern megalopolis, then corn/wheat belts, then western ranching. Any scaled application with the intensity-declines-with-distance logic earns the point."}
+       ]},
+      {id:"greenrev", title:"FRQ 2 · The Republic of Khetan", icon:"🗺️",
+       intro:"The map shows the fictional developing Republic of Khetan. Its western provinces lie on irrigated river plains; its eastern provinces are semiarid, rain-fed uplands. Shading shows the share of cropland planted in Green Revolution high-yield wheat and rice varieties in 2020 (darker green = higher adoption; numbers are percentages).",
+       stim:{type:"choropleth", title:"Green Revolution adoption by province — Republic of Khetan, 2020", cols:6, rows:3,
+         cells:["g","G","m","w","w","w","g","g","G","m","w","w","g","G","m","m","w","w"],
+         cellLabels:["88","71","54","33","15","9","95","90","68","42","18","11","91","76","49","38","14","7"],
+         caption:"Percent of cropland in high-yield varieties. West = irrigated river plains; east = semiarid rain-fed uplands."},
+       stimDesc:"A choropleth grid of 18 provinces: adoption of high-yield varieties is very high (88–95%) in the irrigated western river-plain provinces, moderate (33–76%) in the center, and very low (7–18%) in the semiarid rain-fed eastern uplands.",
+       parts:[
+        {k:"A", q:"Describe the spatial pattern of Green Revolution adoption shown on the map.",
+         pt:"Adoption is highest in the western irrigated river-plain provinces (roughly 88–95%), declines through the center, and is lowest in the semiarid eastern uplands (under 20%) — a clear west-to-east gradient tied to irrigation."},
+        {k:"B", q:"Describe TWO defining elements of the Green Revolution package a province must adopt along with the seeds.",
+         pt:"Any two of: chemical fertilizers, pesticides, expanded/reliable irrigation, mechanization — the high-yield varieties only perform with the full input package."},
+        {k:"C", q:"Explain ONE benefit the Green Revolution has most likely brought to Khetan as a whole.",
+         pt:"Sharply higher cereal yields → greater food supply/security, movement toward grain self-sufficiency, averted famine, or lower food prices — the gain must be tied to the technology."},
+        {k:"D", q:"Explain ONE negative environmental consequence likely emerging in the darkest-shaded provinces.",
+         pt:"Aquifer depletion from intensive irrigation, soil salinization in the dry season, fertilizer/pesticide runoff polluting waterways, or biodiversity loss from monoculture — mechanism required, not just a term."},
+        {k:"E", q:"Explain ONE negative social or economic consequence the Green Revolution may create for Khetan's small farmers.",
+         pt:"Input costs (seeds, chemicals, pumps) favor wealthier farmers → debt, land consolidation, displacement of smallholders and farm laborers, rural out-migration, or shifts in women's agricultural roles — causal chain stated."},
+        {k:"F", q:"Khetan is debating whether to approve genetically modified crop varieties. Explain how GMOs differ from the Green Revolution's original high-yield varieties, and identify ONE debate that accompanies them.",
+         pt:"Original HYVs came from conventional crossbreeding/hybridization; GMOs have DNA directly engineered, often with genes from other species. One debate: food-safety fears, corporate seed control/patents, biodiversity loss, or trade restrictions like EU limits."},
+        {k:"G", q:"Explain the tension Khetan's planners face between short-term food security and long-term land degradation.",
+         pt:"Intensification feeds a growing population now, but overdrawn aquifers, salinization, and exhausted soils (even desertification on the dry margins) erode the land's future carrying capacity — the answer must present both sides as a genuine trade-off."}
+       ]}
+    ],
+    dataChallenge: {
+      title: "The Warping Rings", icon: "🎯",
+      intro: "One market town, three centuries of transport technology. Study the land-use rings around Riverton in 1850, 1950, and 2020, recording what you observe at each stage — then explain the warp.",
+      levels: [
+        {name:"RIVERTON 1850",
+         desc:"Horse carts, firewood, and no refrigeration",
+         note:"Milk spoiled within hours, every home burned wood, and grain traveled by wagon — the transport costs of 1826 still ruled.",
+         prompt:"Describe the ring pattern around Riverton in 1850 and explain the economic logic that placed each land use where it is.",
+         stim:{type:"rings", title:"Riverton, 1850 — a near-textbook pattern",
+           rings:[{label:"Market town",color:"R"},{label:"Dairy & market gardens",color:"G"},{label:"Woodlots (fuel & timber)",color:"g"},{label:"Grain & rotation crops",color:"m"},{label:"Open-range livestock",color:"o"}],
+           caption:"Land use around Riverton, 1850. Von Thünen could have drawn it himself."}},
+        {name:"RIVERTON 1950",
+         desc:"Refrigerated railcars and trucks stretch every ring",
+         note:"The woodlot ring has vanished entirely — coal and oil replaced fuelwood — and every remaining ring sits farther out, bulging along the rail lines and new highways.",
+         prompt:"Describe what changed between 1850 and 1950, and connect each change to a specific transport or energy technology.",
+         stim:{type:"rings", title:"Riverton, 1950 — the rings stretch",
+           rings:[{label:"Metro Riverton",color:"R"},{label:"Dairy zone (pushed out by refrigerated rail)",color:"G"},{label:"Truck farms along the highways",color:"m"},{label:"Commercial grain belt",color:"o"},{label:"Ranching country",color:"b"}],
+           caption:"Refrigeration and trucking push perishable zones outward; the woodlot ring is gone."}},
+        {name:"RIVERTON 2020",
+         desc:"The outermost ring is now the entire planet",
+         note:"Riverton's supermarkets stock New Zealand lamb, Chilean grapes in February, and produce from five continents year-round — while subdivisions cover the old dairy ring.",
+         prompt:"Describe how the 2020 pattern breaks von Thünen's assumptions — and identify where his bid-rent logic still visibly operates.",
+         stim:{type:"rings", title:"Riverton, 2020 — globalized rings",
+           rings:[{label:"Metro core: farmers' markets & vertical farms",color:"R"},{label:"Suburbs paved over the old dairy ring",color:"o"},{label:"Greenbelt & exurban hobby farms",color:"G"},{label:"National specialty regions (fruit, grain, feedlots)",color:"m"},{label:"Global suppliers: NZ lamb, Chilean grapes",color:"B"}],
+           caption:"Containerization, air freight, and global trade make distance-to-Riverton almost irrelevant — almost."}}
+      ],
+      finalQ:"Using all three maps, explain how transportation technology and globalization progressively warped the von Thünen pattern around Riverton between 1850 and 2020 — and explain why the model's underlying bid-rent logic STILL operates even in a globalized food system. (5–7 sentences)",
+      pts:[
+        "Describes the 1850 map as a classic von Thünen pattern and states its logic: transport cost and perishability sort land uses by distance from the market",
+        "Explains the 1950 changes through specific technologies: refrigerated rail/trucking stretched the perishable rings outward, and fossil fuels erased the woodlot ring",
+        "Explains the 2020 pattern through globalization: suburbanization consumed the inner rings while containerization, refrigeration, and air freight (time-space compression) made the whole planet the outer ring — New Zealand lamb, Chilean grapes",
+        "Explains the persistence of bid-rent: land nearest the market still goes to the highest-paying uses (housing, vertical farms, market gardens and greenbelt uses), so the trade-off between land cost and transport cost survives at every scale"
+      ]
+    }
+  },
+
+  stage4: {
+    name: "The Future of Food",
+    target: "I can synthesize the whole unit to debate the sustainability of the global food system and trace my own meals through global commodity chains.",
+    blurb: "Debate a Neo-Malthusian pessimist over the future of the food system, then sketch your own foodshed and defend it in a Socratic interview.",
+    debate: {
+      title: "The Great Grain Debate",
+      intro: "Claude takes the podium as a Neo-Malthusian agro-pessimist who believes the industrial food system is devouring its own foundations. You argue the Boserup/tech-optimist side: necessity breeds invention, and human ingenuity keeps outrunning scarcity. Three rounds — claim, reasoning, real-world evidence — then the Judge rules.",
+      topics: [
+        "Resolved: Industrial agriculture and population growth are destroying the land, and famine will return this century.",
+        "Resolved: The Green Revolution ultimately did more harm than good for the developing world."
+      ],
+      aiRole: "Dr. Cass Andra, Neo-Malthusian agro-pessimist",
+      myRole: "the Boserupian tech-optimist",
+      persona: "You are Dr. Cass Andra, a Neo-Malthusian agricultural ecologist who has spent a career watching farmland die. Argue that industrial agriculture is liquidating its own foundations: topsoil eroding far faster than it forms, the Ogallala and Punjab aquifers being drained, soils salinizing under irrigation, the fertilizer-fed dead zone in the Gulf of Mexico, desertification advancing in the Sahel, crop genetic diversity collapsing into monocultures, and climate stress compounding it all — while population growth and meat-heavy diets keep raising demand. Insist that Green Revolution gains were a one-time harvest bought on ecological credit. Use only real, verifiable examples and never invent statistics. Be vivid, combative, and honest: when the student lands a strong Boserupian point — Borlaug's record, drought-tolerant GMOs, precision agriculture, vertical farming, the long-run fall in global hunger rates — concede its force explicitly before counterattacking."
+    },
+    sketch: {
+      title: "Draw Your Foodshed", icon: "🍽️",
+      intro: "Put tonight's dinner at the center of the canvas and sketch where each ingredient actually came from — rings or arrows reaching from the farm stand down the road out to plantations and pastures across the ocean. Label at least three items with their origins. You are drawing your personal von Thünen diagram at global scale.",
+      namePlaceholder: "Name your foodshed (e.g., 'Taco Night, Traced to Source')",
+      traitsLabel: "List 3+ dinner items you mapped and where each came from (nearest → farthest):",
+      needBoth: "Name your foodshed AND list the dinner items you traced — the professor needs both before the interview can begin.",
+      interviewSys: "You are Professor Vera Campo, a warm but rigorous Socratic AP Human Geography professor conducting a viva about a student's hand-drawn 'foodshed' map titled {NAME}. The student traced tonight's dinner to these origins: {TRAITS}. Ask EXACTLY three numbered questions, one at a time, each building on the student's previous answer. Question 1: pick one item from their list and probe the commodity chain behind it — inputs, growing, processing, shipping, retail — and who captures the value at each link. Question 2: probe luxury crops and food miles versus efficiency — why items like coffee or chocolate can only come from distant tropical plantations, and why a food shipped from far away can sometimes carry a smaller footprint per unit than a local one grown out of season. Question 3: probe the trade-offs of eating only locally — what their plate would lose in February, what happens to distant plantation and export-crop workers if core consumers stop buying, and where von Thünen's bid-rent logic still shows up in their own sketch. Be encouraging but never accept vague answers; press for mechanisms and named examples. After the third answer, deliver a closing reflection that QUOTES at least one of the student's own phrases back to them, names the strongest piece of geographic thinking they showed, and leaves them with one question to chew on at their next dinner."
+    }
+  },
+
+  BOSS_MC: [
+    {q:"Which of the following is an EXTENSIVE agricultural practice?",
+     o:["Market gardening","Plantation agriculture","Nomadic herding","Mixed crop/livestock farming"], a:2, lo:"PSO-5.A", t:"5.1"},
+    {q:"Mediterranean agriculture — grapes, olives, figs, citrus — is best suited to regions with:",
+     o:["Hot, dry summers and mild, rainy winters","Year-round tropical rainfall","Short growing seasons and long, severe winters","Cool, consistently humid summers"], a:0, lo:"PSO-5.A", t:"5.1"},
+    {q:"Flying over Iowa, a traveler sees a vast checkerboard of square fields with evenly spaced, isolated farmsteads. This landscape reflects:",
+     o:["Metes and bounds surveying","The township and range system","The long lot system","Clustered village settlement"], a:1, lo:"PSO-5.B", t:"5.2"},
+    {q:"The long lot survey system divides land into narrow parcels running back from a river primarily to:",
+     o:["Give the maximum number of farms direct water and transport access","Simplify colonial tax collection","Follow natural landmarks such as trees and boulders","Encourage tightly clustered villages"], a:0, lo:"PSO-5.B", t:"5.2"},
+    {q:"Which set of domesticates is associated with the Fertile Crescent hearth?",
+     o:["Maize, beans, and squash","Rice and millet","Wheat, barley, sheep, and goats","Potatoes and llamas"], a:2, lo:"SPS-5.A", t:"5.3"},
+    {q:"Which crop movement is an example of the Columbian Exchange?",
+     o:["Potatoes traveling from the Andes to Europe","Wheat spreading from China to Japan","Rice diffusing within Southeast Asia","Millet spreading across the Sahel"], a:0, lo:"SPS-5.B", t:"5.3"},
+    {q:"A major consequence of the Second Agricultural Revolution was that it:",
+     o:["Ended commercial farming in Western Europe","Freed rural workers to take factory jobs in industrializing cities","Introduced genetically modified organisms","Triggered the first domestication of animals"], a:1, lo:"SPS-5.C", t:"5.4"},
+    {q:"The Green Revolution is best characterized by:",
+     o:["High-yield seed varieties, increased chemical use, and mechanized farming","Organic methods and diversified smallholdings","A global return to subsistence practices","The first use of irrigation in human history"], a:0, lo:"SPS-5.D", t:"5.5"},
+    {q:"Which of the following is a documented criticism of the Green Revolution?",
+     o:["It lowered total cereal output across Asia","Its expensive inputs favored wealthier farmers and deepened rural inequality","It eliminated the use of irrigation","It prevented the mechanization of farming"], a:1, lo:"SPS-5.D", t:"5.5"},
+    {q:"According to bid-rent theory, farmland immediately adjacent to an urban market is most likely devoted to:",
+     o:["Extensive cattle ranching","Long-fallow shifting cultivation","Intensive, high-value production such as market gardening","Low-value grain monoculture"], a:2, lo:"PSO-5.C", t:"5.6"},
+    {q:"Commercial grain farming is typically located in:",
+     o:["Humid tropical lowlands","Semiarid mid-latitude interiors such as the Great Plains and Eurasian steppe","Mediterranean coastal zones","Dense urban fringes"], a:1, lo:"PSO-5.C", t:"5.6"},
+    {q:"A poultry corporation that owns its hatcheries, feed mills, growing contracts, processing plants, and distribution fleet best illustrates:",
+     o:["Subsistence agriculture","Vertical integration within agribusiness","The long lot survey system","Extensive pastoral nomadism"], a:1, lo:"PSO-5.C", t:"5.7"},
+    {q:"In the von Thünen model, dairying and market gardening occupy the innermost ring because:",
+     o:["They require the least labor of any farm type","Their perishable, heavy products carry the highest transport costs","Land nearest the market is the cheapest available","Their animals can walk themselves to market"], a:1, lo:"PSO-5.D", t:"5.8"},
+    {q:"Which development has most weakened the von Thünen model's real-world predictions?",
+     o:["Refrigerated transport that lets perishables travel long distances","The invention of the moldboard plow","The global growth of subsistence farming","Uniformly declining urban populations"], a:0, lo:"PSO-5.D", t:"5.8"},
+    {q:"A developing country that earns most of its export income from cacao alone is most vulnerable to:",
+     o:["Rising bid-rents near its cities","A collapse in the world price of a single commodity","Labor shortages in its manufacturing sector","Excessive diversification of its crops"], a:1, lo:"PSO-5.E", t:"5.9"},
+    {q:"Soil salinization is most closely associated with:",
+     o:["Irrigation in arid climates, where evaporating water leaves salts behind","Terracing on humid tropical hillsides","Crop rotation using nitrogen-fixing legumes","Organic composting on smallholdings"], a:0, lo:"IMP-5.A", t:"5.10"},
+    {q:"Desertification in the Sahel is driven primarily by:",
+     o:["Excessive use of crop rotation","Overgrazing and overcultivation of marginal semiarid land","Overly long fallow periods","The rapid spread of aquaculture"], a:1, lo:"IMP-5.A", t:"5.10"},
+    {q:"A low-income urban neighborhood whose residents lack nearby access to affordable fresh food is best described as a:",
+     o:["Foodshed","Greenbelt","Food desert","Commodity chain"], a:2, lo:"IMP-5.B", t:"5.11"},
+    {q:"Contemporary debates over GMOs, aquaculture, and agricultural biotechnology center primarily on:",
+     o:["Sustainability, biodiversity loss, and heavy fertilizer, pesticide, and water use","Whether food can physically be transported between countries","Proposals to eliminate all commercial farming","Plans to restore hunting and gathering economies"], a:0, lo:"IMP-5.B", t:"5.11"},
+    {q:"In many developing countries, women in agriculture typically:",
+     o:["Hold the majority of agricultural land titles","Perform a large share of subsistence farm labor while rarely owning the land they work","Are legally barred from all forms of farm work","Dominate large-scale mechanized grain operations"], a:1, lo:"IMP-5.C", t:"5.12"}
+  ]
+};
+
+"use strict";
+/* ================= SHARED ENGINE (data-driven by global U) ================= */
+const TOPICS = U.TOPICS, VOCAB = U.VOCAB, VIDEOS = U.VIDEOS, BOSS_MC = U.BOSS_MC;
+const $ = s => document.querySelector(s);
+const el = (tag, attrs={}, html="") => { const e=document.createElement(tag); for(const k in attrs){ if(k==="class") e.className=attrs[k]; else e.setAttribute(k,attrs[k]); } e.innerHTML=html; return e; };
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const shuffle = a => { a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]];} return a; };
+
+/* ---------- progress ---------- */
+const SKEY = "aphug_u" + U.num;
+const DEFAULT_PROGRESS = () => ({ boxes:{}, best:{}, done:{}, frq:{}, boss:null, unlockAll:false });
+let P;
+try { P = Object.assign(DEFAULT_PROGRESS(), JSON.parse(localStorage.getItem(SKEY)||"{}")); }
+catch(e){ P = DEFAULT_PROGRESS(); }
+const save = () => localStorage.setItem(SKEY, JSON.stringify(P));
+
+/* ---------- audio ---------- */
+let currentAudio = null;
+function playTerm(v, btn){
+  if(!v.a) return;
+  if(currentAudio){ currentAudio.pause(); currentAudio=null; }
+  const a = new Audio("audio/"+encodeURIComponent(v.a));
+  currentAudio = a;
+  if(btn){ btn.textContent="▮▮"; a.onended = a.onerror = ()=>{ btn.textContent="🔊"; }; }
+  a.play().catch(()=>{ if(btn) btn.textContent="🔊"; });
+}
+function audioBtn(v, cls){
+  if(!v.a) return "";
+  return `<button class="audio-btn ${cls||""}" title="Hear the term" onclick='event.stopPropagation(); playTerm(VOCAB[${VOCAB.indexOf(v)}], this)'>🔊</button>`;
+}
+
+/* ---------- Claude API ---------- */
+const API = { key: sessionStorage.getItem("aphug_key")||"", model: localStorage.getItem("aphug_model")||"claude-sonnet-4-5" };
+function hasKey(){ return API.key.trim().length > 10; }
+async function askClaude(system, userText, {maxTokens=1200, json=false, history=null}={}){
+  if(!hasKey()) throw new Error("NOKEY");
+  const messages = history ? history.slice() : [];
+  if(userText) messages.push({role:"user", content:userText});
+  const res = await fetch("https://api.anthropic.com/v1/messages",{
+    method:"POST",
+    headers:{ "content-type":"application/json", "x-api-key":API.key.trim(),
+      "anthropic-version":"2023-06-01", "anthropic-dangerous-direct-browser-access":"true" },
+    body: JSON.stringify({ model:API.model, max_tokens:maxTokens, system, messages })
+  });
+  if(!res.ok){ const t = await res.text(); throw new Error("API "+res.status+": "+t.slice(0,300)); }
+  const data = await res.json();
+  let text = (data.content||[]).filter(b=>b.type==="text").map(b=>b.text).join("\n").trim();
+  if(json){
+    const m = text.match(/\{[\s\S]*\}/);
+    if(!m) throw new Error("No JSON in response");
+    return JSON.parse(m[0]);
+  }
+  return text;
+}
+function keyBanner(){
+  if(hasKey()) return "";
+  return `<div class="banner warn">🔑 <b>AI features are off.</b> Paste your Claude API key in <a href="#" onclick="go('settings');return false;">Settings</a> to unlock grading, the debate, and generated scenarios. Everything else works without it.</div>`;
+}
+function spinnerHTML(msg){ return `<div class="muted"><span class="spin"></span> ${esc(msg||"Consulting the AI reader…")}</div>`; }
+function selfCheckHTML(pts){
+  return `<details class="small" style="margin-top:8px"><summary>Self-check rubric (no-AI fallback)</summary><ol style="margin:8px 0 0 20px">${pts.map(p=>`<li>${esc(p)}</li>`).join("")}</ol></details>`;
+}
+const GRADER_PERSONA = `You are an experienced AP Human Geography exam reader grading Unit ${U.num} (${U.title}).
+Grade COLDLY and strictly, exactly like a real AP reader: no pity points, no partial credit unless the rubric genuinely supports it, vague answers earn nothing.
+But EXPLAIN warmly and constructively: for every point, say precisely what earned or lost it, quote the student's own words back when useful, and state exactly what a point-earning answer would include.
+Use CED language (learning objectives like ${Object.values(U.TOPICS).map(t=>t.lo).slice(0,2).join(", ")}) when relevant. Never invent rubric points beyond those given.`;
+
+/* ---------- SVG stimuli builders ---------- */
+function svgStim(spec){
+  if(spec.type==="choropleth") return svgChoroplethGrid(spec);
+  if(spec.type==="pyramid") return svgPyramid(spec);
+  if(spec.type==="curve") return svgCurve(spec);
+  if(spec.type==="rings") return svgRings(spec);
+  if(spec.type==="dots") return svgDots(spec);
+  return "";
+}
+const STIM_COLORS = {B:"#2e5a7a", b:"#6d94ad", m:"#e0c368", o:"#c97b3d", R:"#a33b2e", g:"#4a6b3a", G:"#8fbc8f", w:"#f0ead8"};
+function svgChoroplethGrid(s){
+  const cols=s.cols||6, rows=s.rows||3, cells=s.cells;
+  const w=480, h=160, cw=w/cols, ch=h/rows;
+  let body="";
+  for(let r=0;r<rows;r++) for(let c=0;c<cols;c++){
+    const key=cells[(r*cols+c)%cells.length];
+    body+=`<rect x="${20+c*cw}" y="${40+r*ch}" width="${cw-3}" height="${ch-3}" rx="3" fill="${STIM_COLORS[key]||key}"/>`;
+    if(s.cellLabels && s.cellLabels[r*cols+c]) body+=`<text x="${20+c*cw+cw/2-1}" y="${40+r*ch+ch/2+4}" font-size="10" fill="#fff" text-anchor="middle" font-weight="bold">${s.cellLabels[r*cols+c]}</text>`;
+  }
+  return `<svg viewBox="0 0 520 235" style="width:100%;background:#fdfaf1;border-radius:8px;border:2px solid var(--line)">
+   <text x="20" y="24" font-size="14" font-weight="bold" fill="#2c2318">${esc(s.title)}</text>${body}
+   <text x="20" y="226" font-size="10" fill="#666">${esc(s.caption||"")}</text></svg>`;
+}
+function svgPyramid(s){
+  // s.male / s.female: arrays bottom→top of % (0-10), s.ages labels
+  const n=s.male.length, bh=150/n;
+  let bars="", mid=260;
+  for(let i=0;i<n;i++){
+    const y=190-(i+1)*bh;
+    bars+=`<rect x="${mid-6-s.male[i]*18}" y="${y}" width="${s.male[i]*18}" height="${bh-2}" fill="#2e5a7a"/>`;
+    bars+=`<rect x="${mid+6}" y="${y}" width="${s.female[i]*18}" height="${bh-2}" fill="#a33b2e"/>`;
+    if(s.ages && s.ages[i]) bars+=`<text x="${mid}" y="${y+bh/2+3}" font-size="7.5" fill="#444" text-anchor="middle">${s.ages[i]}</text>`;
+  }
+  return `<svg viewBox="0 0 520 235" style="width:100%;background:#fdfaf1;border-radius:8px;border:2px solid var(--line)">
+   <text x="20" y="24" font-size="14" font-weight="bold" fill="#2c2318">${esc(s.title)}</text>
+   <text x="150" y="40" font-size="10" fill="#2e5a7a" font-weight="bold">◀ MALE %</text>
+   <text x="320" y="40" font-size="10" fill="#a33b2e" font-weight="bold">FEMALE % ▶</text>
+   ${bars}
+   <text x="20" y="226" font-size="10" fill="#666">${esc(s.caption||"")}</text></svg>`;
+}
+function svgCurve(s){
+  // s.series: [{name,color,pts:[[x0-100,y0-100],...]}] plotted in 480x150 area
+  const X=x=>20+x*4.6, Y=y=>190-y*1.5;
+  let body="", ly=36;
+  s.series.forEach(se=>{
+    const d = se.pts.map((p,i)=>(i?"L":"M")+X(p[0]).toFixed(1)+","+Y(p[1]).toFixed(1)).join(" ");
+    body+=`<path d="${d}" fill="none" stroke="${STIM_COLORS[se.color]||se.color}" stroke-width="2.5"/>`;
+    body+=`<text x="380" y="${ly}" font-size="10" fill="${STIM_COLORS[se.color]||se.color}" font-weight="bold">■ ${esc(se.name)}</text>`; ly+=13;
+  });
+  (s.vlines||[]).forEach(v=>{ body+=`<line x1="${X(v.x)}" y1="45" x2="${X(v.x)}" y2="192" stroke="#c9b98a" stroke-dasharray="4 3"/><text x="${X(v.x)}" y="205" font-size="9" fill="#666" text-anchor="middle">${esc(v.label)}</text>`; });
+  return `<svg viewBox="0 0 520 235" style="width:100%;background:#fdfaf1;border-radius:8px;border:2px solid var(--line)">
+   <text x="20" y="24" font-size="14" font-weight="bold" fill="#2c2318">${esc(s.title)}</text>
+   <line x1="20" y1="192" x2="500" y2="192" stroke="#888"/><line x1="20" y1="45" x2="20" y2="192" stroke="#888"/>
+   ${body}<text x="20" y="226" font-size="10" fill="#666">${esc(s.caption||"")}</text></svg>`;
+}
+function svgRings(s){
+  let body=""; const cx=260, cy=125;
+  for(let i=s.rings.length-1;i>=0;i--){
+    body+=`<circle cx="${cx}" cy="${cy}" r="${(i+1)*22}" fill="${STIM_COLORS[s.rings[i].color]||s.rings[i].color}" stroke="#fdfaf1" stroke-width="2"/>`;
+  }
+  s.rings.forEach((r,i)=>{ body+=`<text x="${cx+15+(i)*22}" y="${cy+4}" font-size="8.5" fill="#20180c" font-weight="bold">${i+1}</text>`; });
+  let ly=50;
+  s.rings.forEach((r,i)=>{ body+=`<text x="390" y="${ly}" font-size="10" fill="#2c2318"><tspan font-weight="bold">${i+1}.</tspan> ${esc(r.label)}</text>`; ly+=14; });
+  return `<svg viewBox="0 0 520 235" style="width:100%;background:#fdfaf1;border-radius:8px;border:2px solid var(--line)">
+   <text x="20" y="24" font-size="14" font-weight="bold" fill="#2c2318">${esc(s.title)}</text>${body}
+   <text x="20" y="226" font-size="10" fill="#666">${esc(s.caption||"")}</text></svg>`;
+}
+function svgDots(s){
+  let dots="";
+  const rng=(seed=>()=> (seed=(seed*9301+49297)%233280)/233280)(42);
+  (s.clusters||[]).forEach(c=>{
+    for(let k=0;k<c.n;k++){ const a=rng()*6.283, d=rng()*c.r;
+      dots+=`<circle cx="${(c.x+Math.cos(a)*d).toFixed(1)}" cy="${(c.y+Math.sin(a)*d*0.6).toFixed(1)}" r="${(rng()*1.3+0.6).toFixed(1)}" fill="#ffe9a8" opacity="${c.br}"/>`; }
+  });
+  return `<svg viewBox="0 0 520 340" style="width:100%;background:#0b1026;border-radius:8px;border:2px solid var(--line)">
+   <path d="M60,60 Q160,25 300,45 Q460,60 470,150 Q485,250 400,300 Q280,330 160,300 Q60,270 55,180 Z" fill="#151b36" stroke="#2a3358"/>
+   ${dots}<text x="12" y="330" fill="#8fa0d0" font-size="11">${esc(s.caption||"")}</text></svg>`;
+}
+
+/* ---------- navigation ---------- */
+const STAGES = [
+ {id:"home",   label:"🛂 Passport"},
+ {id:"videos", label:"🎬 Videos"},
+ {id:"stage1", label:"I · Toolkit"},
+ {id:"stage2", label:"II · Apply"},
+ {id:"stage3", label:"III · Analyze"},
+ {id:"stage4", label:"IV · Extend"},
+ {id:"stage5", label:"V · Boss Battle"},
+ {id:"vocab",  label:"📖 Glossary"},
+ {id:"settings", label:"⚙️"}
+];
+function s1keys(){ return ["blitz","lineup"].concat(U.stage1.sortRounds.map((r,i)=>"sort"+i), ["odd"]); }
+function s2keys(){ return ["scen","class","binary"].concat([0,1,2].map(i=>"sa"+i)); }
+function s3keys(){ return U.stage3.frqs.map(f=>"frq_"+f.id).concat(["datachal"]); }
+function stageMastery(){
+  const f=(keys)=>keys.filter(a=>P.done[a]).length/keys.length;
+  return {s1:f(s1keys()), s2:f(s2keys()), s3:f(s3keys())};
+}
+function stageUnlocked(id){
+  if(P.unlockAll) return true;
+  if(["home","videos","vocab","settings","stage1"].includes(id)) return true;
+  const m = stageMastery();
+  if(id==="stage2") return m.s1 >= .5;
+  if(id==="stage3") return m.s2 >= .5;
+  if(id==="stage4"||id==="stage5") return m.s3 >= .5;
+  return true;
+}
+function renderNav(){
+  const nav = $("#nav"); nav.innerHTML="";
+  STAGES.forEach(s=>{
+    const b = el("button",{}, s.label + (stageUnlocked(s.id)?"":" <span class='lockic'>🔒</span>"));
+    if(s.id===VIEW) b.classList.add("active");
+    if(!stageUnlocked(s.id)) b.classList.add("locked");
+    b.onclick = ()=> go(s.id);
+    nav.appendChild(b);
+  });
+}
+let VIEW = "home";
+function go(id){
+  if(!stageUnlocked(id)){
+    alert("This stage unlocks once you've completed about half of the previous stage's activities. (Or flip 'Unlock everything' in Settings — you're the boss of your own expedition.)");
+    return;
+  }
+  if(typeof blitz!=="undefined" && blitz){ clearInterval(blitz.timer); blitz=null; }
+  if(currentAudio){ currentAudio.pause(); currentAudio=null; }
+  VIEW = id; renderNav();
+  const app = $("#app"); app.innerHTML="";
+  ({home:renderHome, videos:renderVideos, stage1:renderStage1, stage2:renderStage2,
+    stage3:renderStage3, stage4:renderStage4, stage5:renderStage5, vocab:renderGlossary,
+    settings:renderSettings})[id](app);
+  window.scrollTo(0,0);
+}
+function markDone(act){ P.done[act]=true; save(); renderNav(); }
+
+/* ---------- HOME ---------- */
+function topicProgress(tid){
+  const terms = VOCAB.filter(v=>v.topic===tid);
+  const learned = terms.filter(v=>(P.boxes[v.t]||0)>=2).length;
+  return terms.length ? learned/terms.length : 0;
+}
+function renderHome(app){
+  const m = stageMastery();
+  let topicCards = "";
+  for(const tid in TOPICS){
+    const pr = topicProgress(tid);
+    topicCards += `<div class="passport-topic">
+      <div class="stamp ${pr>=0.8?"got":""}">✅</div>
+      <h4>${tid} · ${esc(TOPICS[tid].name)}</h4>
+      <div class="small muted">${TOPICS[tid].lo}</div>
+      <div class="meter"><div style="width:${Math.round(pr*100)}%"></div></div>
+      <div class="small muted">${Math.round(pr*100)}% of vocabulary mastered (flashcard box ≥ 2)</div>
+    </div>`;
+  }
+  const s4pct = P.done.debate&&P.done.sketch?1:(P.done.debate||P.done.sketch?0.5:0);
+  const stageRows = [
+    {n:"Stage I — Build Your Toolkit", dok:"DOK 1", d:U.stage1.blurb, pct:m.s1, id:"stage1", c:1},
+    {n:"Stage II — Use the Tools", dok:"DOK 2", d:U.stage2.blurb, pct:m.s2, id:"stage2", c:2},
+    {n:"Stage III — Think Like a Geographer", dok:"DOK 3", d:U.stage3.blurb, pct:m.s3, id:"stage3", c:3},
+    {n:"Stage IV — "+U.stage4.name, dok:"DOK 4", d:U.stage4.blurb, pct:s4pct, id:"stage4", c:4},
+    {n:"Stage V — Boss Battle", dok:"PPC "+U.num, d:"20 multiple-choice + 1 stimulus FRQ, with a score report by learning objective.", pct:P.boss? P.boss.mc/20 : 0, id:"stage5", c:4}
+  ];
+  app.innerHTML = `
+   <div class="card">
+    <h2>Your Geographer's Passport — Unit ${U.num}</h2>
+    <p>${esc(U.intro)} Start with the <a href="#" onclick="go('videos');return false;">two featured videos</a>, then climb the DOK stages in order — each unlocks at ~50% of the one before (or unlock everything in Settings).</p>
+    <div class="grid3" style="margin-top:12px">${topicCards}</div>
+   </div>
+   <div class="card"><h2>Expedition Stages</h2>
+    ${stageRows.map(s=>`
+      <div class="stagecard ${stageUnlocked(s.id)?"":"locked"}" style="margin-bottom:12px">
+        <div class="row" style="justify-content:space-between">
+          <h3>${esc(s.n)} <span class="tag dok${s.c}">${s.dok}</span></h3>
+          <button class="btn sm ${stageUnlocked(s.id)?"":"ghost"}" onclick="go('${s.id}')">${stageUnlocked(s.id)?"Enter →":"🔒 Locked"}</button>
+        </div>
+        <p class="small muted">${esc(s.d)}</p>
+        <div class="meter"><div style="width:${Math.round(s.pct*100)}%"></div></div>
+      </div>`).join("")}
+   </div>`;
+}
+
+/* ---------- VIDEOS ---------- */
+function renderVideos(app){
+  app.innerHTML = `<div class="card"><h2>Featured Expedition Briefings</h2>
+   <p class="muted">Watch in order — each has a comprehension check drawn straight from the video.</p></div>
+   <div class="vgrid" id="vgrid"></div>`;
+  const grid = $("#vgrid");
+  VIDEOS.forEach((v,vi)=>{
+    const card = el("div",{class:"card"});
+    card.innerHTML = `<h2>${esc(v.title)}</h2><p class="muted small">${esc(v.blurb)}</p>
+      <video controls preload="metadata" src="${encodeURI(v.file)}"></video>
+      <h3>Comprehension check</h3><div id="vq${vi}"></div>`;
+    grid.appendChild(card);
+    renderVideoQuiz(vi);
+  });
+}
+function renderVideoQuiz(vi){
+  const box = $("#vq"+vi); const v = VIDEOS[vi];
+  let idx=0, score=0;
+  const show = ()=>{
+    if(!document.getElementById("vq"+vi)) return;
+    if(idx>=v.quiz.length){
+      box.innerHTML = `<div class="feedback-good"><b>${score}/${v.quiz.length}</b> — ${score===v.quiz.length?"a perfect briefing debrief! 🏅":"review the moments you missed and rewatch if needed."}</div>
+        <button class="btn sm ghost" onclick="renderVideoQuiz(${vi})">Retake</button>`;
+      if(score>=Math.ceil(v.quiz.length*0.7)) markDone("video"+vi);
+      return;
+    }
+    const q = v.quiz[idx];
+    box.innerHTML = `<p><b>Q${idx+1}/${v.quiz.length}.</b> ${esc(q.q)}</p>` +
+      q.o.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join("");
+    box.querySelectorAll(".opt").forEach(b=>{
+      b.onclick = ()=>{
+        const i=+b.dataset.i;
+        box.querySelectorAll(".opt").forEach(x=>x.disabled=true);
+        b.classList.add(i===q.a?"right":"wrong");
+        if(i===q.a) score++;
+        else box.querySelector(`[data-i="${q.a}"]`).classList.add("right");
+        setTimeout(()=>{ idx++; show(); }, 1100);
+      };
+    });
+  };
+  show();
+}
+
+/* ---------- GLOSSARY ---------- */
+function renderGlossary(app){
+  app.innerHTML = `<div class="card"><h2>Unit ${U.num} Glossary — ${VOCAB.length} terms</h2>
+    <div class="row" style="margin-bottom:10px">
+      <select id="gt"><option value="">All topics</option>${Object.keys(TOPICS).map(t=>`<option>${t}</option>`).join("")}</select>
+      <select id="gtier"><option value="">Core + enrichment</option><option value="core">CED-essential only</option><option value="plus">Enrichment only</option></select>
+      <input type="text" id="gq" placeholder="Search terms…" style="flex:1; min-width:160px">
+    </div><div id="glist"></div></div>`;
+  const draw = ()=>{
+    const t=$("#gt").value, tier=$("#gtier").value, q=$("#gq").value.toLowerCase();
+    $("#glist").innerHTML = VOCAB.filter(v=>(!t||v.topic===t)&&(!tier||v.tier===tier)&&(!q||v.t.toLowerCase().includes(q)))
+      .map(v=>`<div style="padding:10px 0; border-bottom:1px dashed var(--line)">
+        <div class="row" style="gap:8px">${audioBtn(v,"sm")}<b>${esc(v.t)}</b>
+          <span class="tag ${v.tier==="core"?"core":""}">${v.tier==="core"?"CED":"enrichment"}</span>
+          <span class="tag">${v.topic}</span>${v.a?"":"<span class='tag'>no audio</span>"}
+          <span class="tag">box ${P.boxes[v.t]||0}/3</span></div>
+        <div class="small" style="margin-top:4px">${esc(v.d)}</div></div>`).join("") || "<p class='muted'>No matches.</p>";
+  };
+  ["gt","gtier","gq"].forEach(id=>$("#"+id).oninput=draw);
+  draw();
+}
+
+/* ---------- SETTINGS ---------- */
+function renderSettings(app){
+  app.innerHTML = `<div class="card"><h2>Settings</h2>
+    <h3>🔑 Claude API key</h3>
+    <p class="small muted">Powers grading, the debate, and generated scenarios. Held only in this browser session and sent only to api.anthropic.com. Closing the browser forgets it. (Shared across the unit sites on this domain.)</p>
+    <div class="row"><input type="password" id="skey" placeholder="sk-ant-…" style="flex:1; min-width:240px" value="${esc(API.key)}">
+    <button class="btn" id="savekey">Save</button><button class="btn ghost" id="testkey">Test connection</button></div>
+    <div id="keymsg" class="small" style="margin-top:8px"></div>
+    <h3 style="margin-top:18px">Model</h3>
+    <input type="text" id="smodel" value="${esc(API.model)}" style="width:280px">
+    <p class="small muted">Default <code>claude-sonnet-4-5</code> is a good grader.</p>
+    <h3 style="margin-top:18px">Progression</h3>
+    <label class="small"><input type="checkbox" id="sunlock" ${P.unlockAll?"checked":""}> Unlock every stage (skip mastery gates)</label>
+    <h3 style="margin-top:18px">Danger zone</h3>
+    <button class="btn red sm" id="sreset">Reset all progress</button>
+  </div>`;
+  $("#savekey").onclick = ()=>{
+    API.key = $("#skey").value.trim(); sessionStorage.setItem("aphug_key", API.key);
+    API.model = $("#smodel").value.trim()||"claude-sonnet-4-5"; localStorage.setItem("aphug_model", API.model);
+    $("#keymsg").innerHTML = "✅ Saved for this session.";
+  };
+  $("#testkey").onclick = async ()=>{
+    API.key = $("#skey").value.trim(); sessionStorage.setItem("aphug_key", API.key);
+    API.model = $("#smodel").value.trim()||"claude-sonnet-4-5"; localStorage.setItem("aphug_model", API.model);
+    $("#keymsg").innerHTML = spinnerHTML("Pinging Claude…");
+    try{ const r = await askClaude("Reply with exactly: READY", "ping", {maxTokens:10});
+      $("#keymsg").innerHTML = r.includes("READY") ? "✅ Connected — the AI reader is at their desk." : "⚠️ Connected, unexpected reply: "+esc(r);
+    }catch(e){ $("#keymsg").innerHTML = "❌ "+esc(e.message); }
+  };
+  $("#sunlock").onchange = e=>{ P.unlockAll = e.target.checked; save(); renderNav(); };
+  $("#sreset").onclick = ()=>{ if(confirm("Erase all passport progress, scores, and flashcard boxes?")){ P = DEFAULT_PROGRESS(); save(); go("home"); } };
+}
+
+/* ================= STAGE 1 ================= */
+function renderStage1(app){
+  app.innerHTML = `<div class="card"><h2>Stage I · Build Your Toolkit <span class="tag dok1">DOK 1</span></h2>
+   <p class="small muted">Learning target: <i>${esc(U.stage1.target)}</i> Success = <b>answer correctly</b>. Your audio recordings power the listening games — press 🔊 anywhere.</p>
+   <div class="row">
+     <button class="btn" onclick="s1tab('fc')">🎧 Audio Flashcards</button>
+     <button class="btn" onclick="s1tab('blitz')">⚡ Vocab Blitz</button>
+     <button class="btn" onclick="s1tab('lineup')">${U.stage1.lineup.icon} ${esc(U.stage1.lineup.title)}</button>
+     <button class="btn" onclick="s1tab('sort')">🗃️ Sort the Toolbox</button>
+     <button class="btn" onclick="s1tab('odd')">🕵️ Odd One Out</button>
+   </div></div><div id="s1box"></div>`;
+  s1tab("fc");
+}
+function s1tab(which){
+  const box = $("#s1box"); box.innerHTML="";
+  ({fc:renderFlashcards, blitz:renderBlitz, lineup:renderLineup, sort:renderSortGame, odd:renderOddGame})[which](box);
+}
+/* flashcards */
+let fcDeck=[], fcIdx=0;
+function buildDeck(filter){
+  let terms = VOCAB.filter(v=>!filter||v.topic===filter);
+  return shuffle(terms).sort((a,b)=>(P.boxes[a.t]||0)-(P.boxes[b.t]||0));
+}
+function renderFlashcards(box){
+  box.innerHTML = `<div class="card">
+    <div class="row" style="justify-content:space-between">
+      <h3>🎧 Audio Flashcards <span class="muted small">— hear it, recall it, rate yourself (Leitner boxes 0→3)</span></h3>
+      <select id="fcf"><option value="">All topics</option>${Object.keys(TOPICS).map(t=>`<option value="${t}">${t} ${TOPICS[t].name}</option>`).join("")}</select>
+    </div><div id="fcarea"></div></div>`;
+  $("#fcf").onchange = ()=>{ fcDeck=buildDeck($("#fcf").value); fcIdx=0; drawCard(); };
+  fcDeck = buildDeck(""); fcIdx=0; drawCard();
+}
+function drawCard(){
+  const area = $("#fcarea"); if(!area) return;
+  if(!fcDeck.length){ area.innerHTML="<p class='muted'>No cards in this filter.</p>"; return; }
+  const v = fcDeck[fcIdx % fcDeck.length];
+  const bx = P.boxes[v.t]||0;
+  area.innerHTML = `
+   <p class="small muted" style="text-align:center">Card ${fcIdx%fcDeck.length+1} of ${fcDeck.length} · box ${bx}/3 · ${v.a?"tap 🔊 then recall the definition":"(no audio — read the term)"}</p>
+   <div class="fcard" id="fcard"><div class="fcard-inner">
+     <div class="fface front"><div class="term">${esc(v.t)}</div>${v.a?audioBtn(v):""}<div class="muted small">tap card to flip</div></div>
+     <div class="fface back"><div class="def">${esc(v.d)}</div><span class="tag ${v.tier==="core"?"core":""}">${v.tier==="core"?"CED-essential":"enrichment"} · ${v.topic}</span></div>
+   </div></div>
+   <div class="row" style="justify-content:center; margin-top:14px">
+     <button class="btn red sm" onclick="rateCard(0)">Again (box 0)</button>
+     <button class="btn sm" style="background:var(--warn)" onclick="rateCard(1)">Hard</button>
+     <button class="btn green sm" onclick="rateCard(2)">Got it</button>
+     <button class="btn gold sm" onclick="rateCard(3)">Easy (box 3)</button>
+   </div>`;
+  $("#fcard").onclick = ()=> $("#fcard").classList.toggle("flipped");
+  if(v.a) setTimeout(()=>playTerm(v), 250);
+}
+function rateCard(r){
+  const v = fcDeck[fcIdx % fcDeck.length];
+  const bx = P.boxes[v.t]||0;
+  P.boxes[v.t] = r===0?0 : r===1? Math.max(0,bx) : r===2? Math.min(3,bx+1) : 3;
+  save(); fcIdx++; drawCard();
+}
+/* blitz */
+let blitz = null;
+function renderBlitz(box){
+  box.innerHTML = `<div class="card"><h3>⚡ Vocab Blitz — 60 seconds</h3>
+   <p class="small muted">Your voice says the term → smash the right definition. Streaks multiply points (max ×4).</p>
+   <div class="row"><label class="small"><input type="checkbox" id="bz-core" checked> CED-essential terms only</label></div>
+   <div id="bzarea" style="margin-top:10px"><button class="btn gold" onclick="startBlitz()">Start round ▶</button>
+   ${P.best.blitz?`<p class="small muted" style="margin-top:8px">Personal best: <b>${P.best.blitz.score}</b> pts</p>`:""}</div></div>`;
+}
+function startBlitz(){
+  const pool = VOCAB.filter(v=>$("#bz-core").checked ? v.tier==="core" : true);
+  blitz = {t:60, score:0, streak:0, n:0, pool:shuffle(pool), timer:null};
+  blitz.timer = setInterval(()=>{ if(!$("#bzarea")){ clearInterval(blitz.timer); blitz=null; return; }
+    blitz.t--; const hud=$("#bz-t"); if(hud) hud.textContent=blitz.t+"s";
+    if(blitz.t<=0) endBlitz(); }, 1000);
+  nextBlitzQ();
+}
+function nextBlitzQ(){
+  if(!blitz) return;
+  if(!$("#bzarea")){ clearInterval(blitz.timer); blitz=null; return; }
+  const v = blitz.pool[blitz.n % blitz.pool.length]; blitz.n++;
+  const wrong = shuffle(VOCAB.filter(x=>x.t!==v.t)).slice(0,3);
+  const opts = shuffle([{d:v.d, ok:true}, ...wrong.map(w=>({d:w.d, ok:false}))]);
+  $("#bzarea").innerHTML = `
+   <div class="blitz-hud"><span>⏱ <b id="bz-t">${blitz.t}s</b></span><span>🔥 streak <b>${blitz.streak}</b> (×${Math.min(4,1+Math.floor(blitz.streak/3))})</span><span>⭐ <b>${blitz.score}</b></span></div>
+   <div class="row" style="justify-content:center; margin-bottom:8px">
+     ${v.a?`<button class="audio-btn" onclick='playTerm(VOCAB[${VOCAB.indexOf(v)}], this)'>🔊</button><span class="muted small">listen…</span>`:`<b style="font-size:1.2rem">${esc(v.t)}</b>`}
+   </div>
+   ${opts.map((o,i)=>`<button class="opt" data-ok="${o.ok}">${esc(o.d)}</button>`).join("")}`;
+  if(v.a) playTerm(v);
+  document.querySelectorAll("#bzarea .opt").forEach(b=>{
+    b.onclick = ()=>{
+      const ok = b.dataset.ok==="true";
+      document.querySelectorAll("#bzarea .opt").forEach(x=>x.disabled=true);
+      b.classList.add(ok?"right":"wrong");
+      if(ok){ blitz.streak++; blitz.score += 10*Math.min(4,1+Math.floor((blitz.streak-1)/3)); }
+      else blitz.streak=0;
+      setTimeout(nextBlitzQ, ok?350:900);
+    };
+  });
+}
+function endBlitz(){
+  clearInterval(blitz.timer);
+  if(!$("#bzarea")){ blitz=null; return; }
+  const s = blitz.score;
+  const prev = P.best.blitz?P.best.blitz.score:0;
+  if(s>prev) P.best.blitz={score:s};
+  if(s>=150) markDone("blitz"); else save();
+  $("#bzarea").innerHTML = `<div class="bigscore">${s} pts</div>
+   <p style="text-align:center" class="muted">${s>prev?"🏅 New personal best!":"Best: "+Math.max(s,prev)+" pts"} ${s>=150?"— Blitz mastery stamped ✅":"— score 150+ to stamp this activity"}</p>
+   <div class="row" style="justify-content:center"><button class="btn gold" onclick="startBlitz()">Again ▶</button></div>`;
+  blitz=null;
+}
+/* lineup (match game) */
+let lup=null;
+function renderLineup(box){
+  const L = U.stage1.lineup;
+  lup = {sel:null, matched:{}, wrongs:0};
+  const chips = shuffle(L.items.map(p=>p.p));
+  const slots = shuffle(L.items.map((p,i)=>i));
+  box.innerHTML = `<div class="card"><h3>${L.icon} ${esc(L.title)}</h3>
+   <p class="small muted">${esc(L.intro)}</p>
+   <div id="pchips">${chips.map(c=>`<span class="chip" data-p="${esc(c)}" onclick="lupPick(this)">${esc(c)}</span>`).join("")}</div>
+   <div class="grid2" style="margin-top:10px">
+    ${slots.map(i=>`<div class="bin" data-i="${i}" onclick="lupDrop(this)"><h4>${esc(L.items[i].props)}</h4>${L.items[i].use?`<div class="small muted" style="text-align:center">${esc(L.items[i].use)}</div>`:""}<div class="placedbox"></div></div>`).join("")}
+   </div><div id="lupmsg" style="margin-top:10px"></div></div>`;
+}
+function lupPick(chip){
+  if(chip.classList.contains("done")) return;
+  document.querySelectorAll("#pchips .chip").forEach(c=>c.classList.remove("sel"));
+  chip.classList.add("sel"); lup.sel = chip;
+}
+function lupDrop(bin){
+  if(!lup.sel) return;
+  const L = U.stage1.lineup;
+  const name = lup.sel.dataset.p, i = +bin.dataset.i;
+  const ok = L.items[i].p === name;
+  const span = el("span",{class:"placed "+(ok?"ok":"no")}, esc(name));
+  bin.querySelector(".placedbox").appendChild(span);
+  if(ok){ lup.sel.classList.add("done"); lup.sel.classList.remove("sel"); lup.matched[name]=1; }
+  else { lup.wrongs++; setTimeout(()=>span.remove(), 900); lup.sel.classList.remove("sel"); }
+  lup.sel=null;
+  if(Object.keys(lup.matched).length===L.items.length){
+    $("#lupmsg").innerHTML = `<div class="feedback-good">All matched with ${lup.wrongs} miss${lup.wrongs===1?"":"es"}. ${lup.wrongs<=1?"Mastery stamped ✅":"Replay for a clean run (≤1 miss) to stamp it."}</div><button class="btn sm ghost" onclick="s1tab('lineup')">Replay</button>`;
+    if(lup.wrongs<=1) markDone("lineup");
+  }
+}
+/* sort */
+let sortState=null;
+function renderSortGame(box){
+  box.innerHTML = `<div class="card"><h3>🗃️ Sort the Toolbox</h3>
+   <p class="small muted">Classification rounds. Tap an item, then its bin.</p>
+   <div class="row">${U.stage1.sortRounds.map((r,i)=>`<button class="btn sm ${P.done["sort"+i]?"green":""}" onclick="startSort(${i})">${P.done["sort"+i]?"✅ ":""}${esc(r.title)}</button>`).join("")}</div>
+   <div id="sortarea" style="margin-top:12px"></div></div>`;
+}
+function startSort(ri){
+  const r = U.stage1.sortRounds[ri];
+  sortState = {ri, sel:null, left:r.items.length, wrongs:0};
+  $("#sortarea").innerHTML = `
+   <h4 style="margin-bottom:6px">${esc(r.title)}</h4>
+   <div id="sortchips">${shuffle(r.items.map((it,i)=>i)).map(i=>`<span class="chip" data-i="${i}" onclick="sortPick(this)">${esc(r.items[i][0])}</span>`).join("")}</div>
+   <div class="grid3" style="margin-top:10px">${r.bins.map((b,bi)=>`<div class="bin" data-b="${bi}" onclick="sortDrop(this)"><h4>${esc(b)}</h4><div class="placedbox"></div></div>`).join("")}</div>
+   <div id="sortmsg" style="margin-top:10px"></div>`;
+}
+function sortPick(chip){ if(chip.classList.contains("done"))return;
+  document.querySelectorAll("#sortchips .chip").forEach(c=>c.classList.remove("sel"));
+  chip.classList.add("sel"); sortState.sel=chip; }
+function sortDrop(bin){
+  if(!sortState.sel) return;
+  const r = U.stage1.sortRounds[sortState.ri];
+  const i = +sortState.sel.dataset.i, bi = +bin.dataset.b;
+  const ok = r.items[i][1]===bi;
+  const span = el("span",{class:"placed "+(ok?"ok":"no")}, esc(r.items[i][0]));
+  bin.querySelector(".placedbox").appendChild(span);
+  if(ok){ sortState.sel.classList.add("done"); sortState.left--; }
+  else { sortState.wrongs++; setTimeout(()=>span.remove(),900); }
+  sortState.sel.classList.remove("sel"); sortState.sel=null;
+  if(sortState.left===0){
+    const clean = sortState.wrongs<=1;
+    $("#sortmsg").innerHTML = `<div class="${clean?"feedback-good":"feedback-bad"}">Round complete — ${sortState.wrongs} misclassification${sortState.wrongs===1?"":"s"}. ${clean?"Stamped ✅":"One miss allowed for the stamp — run it back!"}</div>`;
+    if(clean){ markDone("sort"+sortState.ri); }
+  }
+}
+/* odd one out */
+function renderOddGame(box){
+  const SETS = U.stage1.oddSets;
+  let order = shuffle(SETS.map((s,i)=>i)); let idx=0, score=0;
+  box.innerHTML = `<div class="card"><h3>🕵️ Odd One Out</h3><p class="small muted">One term doesn't belong. ${SETS.length} rounds.</p><div id="oddarea"></div></div>`;
+  const show = ()=>{
+    if(!$("#oddarea")) return;
+    if(idx>=order.length){
+      const ok = score>=SETS.length-2;
+      $("#oddarea").innerHTML = `<div class="bigscore">${score}/${SETS.length}</div>
+        <p style="text-align:center" class="muted">${ok?"Sharp eye — stamped ✅":"Get within 2 of perfect to stamp it."}</p>
+        <div class="row" style="justify-content:center"><button class="btn gold" onclick="s1tab('odd')">Again ▶</button></div>`;
+      if(ok) markDone("odd");
+      return;
+    }
+    const s = SETS[order[idx]];
+    $("#oddarea").innerHTML = `<p class="small muted">Round ${idx+1}/${order.length} · score ${score}</p>` +
+      s.items.map((it,i)=>`<button class="opt" data-i="${i}">${esc(it)}</button>`).join("") + `<div id="oddwhy"></div>`;
+    document.querySelectorAll("#oddarea .opt").forEach(b=>{
+      b.onclick=()=>{
+        const i=+b.dataset.i;
+        document.querySelectorAll("#oddarea .opt").forEach(x=>x.disabled=true);
+        b.classList.add(i===s.odd?"right":"wrong");
+        if(i!==s.odd) document.querySelector(`#oddarea [data-i="${s.odd}"]`).classList.add("right");
+        else score++;
+        $("#oddwhy").innerHTML = `<div class="${i===s.odd?"feedback-good":"feedback-bad"}">${esc(s.why)}</div>`;
+        setTimeout(()=>{idx++; show();}, 2100);
+      };
+    });
+  };
+  show();
+}
+
+/* ================= STAGE 2 ================= */
+function renderStage2(app){
+  app.innerHTML = `<div class="card"><h2>Stage II · Use the Tools <span class="tag dok2">DOK 2</span></h2>
+   <p class="small muted">Learning target: <i>${esc(U.stage2.target)}</i> Success = <b>establish and explain with examples</b>.</p>
+   ${keyBanner()}
+   <div class="row">
+     <button class="btn" onclick="s2tab('scen')">${U.stage2.scenarios.icon} ${esc(U.stage2.scenarios.title)}</button>
+     <button class="btn" onclick="s2tab('class')">${U.stage2.classifier.icon} ${esc(U.stage2.classifier.title)}</button>
+     <button class="btn" onclick="s2tab('binary')">${U.stage2.binary.icon} ${esc(U.stage2.binary.title)}</button>
+     <button class="btn" onclick="s2tab('sa')">✍️ Short Answers (AI-graded)</button>
+   </div></div><div id="s2box"></div>`;
+  s2tab("scen");
+}
+function s2tab(w){ const b=$("#s2box"); b.innerHTML=""; ({scen:renderScen, class:renderClassifier, binary:renderBinary, sa:renderDok2SA})[w](b); }
+/* scenarios */
+function renderScen(box){
+  const S = U.stage2.scenarios;
+  let order=shuffle(S.bank.map((s,i)=>i)), idx=0, score=0;
+  box.innerHTML=`<div class="card"><h3>${S.icon} ${esc(S.title)}</h3><p class="small muted">${esc(S.intro)}</p><div id="scarea2"></div></div>`;
+  const show=()=>{
+    if(!$("#scarea2")) return;
+    if(idx>=order.length){
+      const ok=score>=S.bank.length-1;
+      $("#scarea2").innerHTML=`<div class="bigscore">${score}/${S.bank.length}</div><p class="muted" style="text-align:center">${ok?"Certified — stamped ✅":"Within 1 of perfect stamps it."}</p>
+       <div class="row" style="justify-content:center"><button class="btn gold" onclick="s2tab('scen')">Replay</button>
+       <button class="btn ghost" onclick="aiScenario()">✨ Generate a fresh scenario with Claude</button></div><div id="aiscen" style="margin-top:12px"></div>`;
+      if(ok) markDone("scen");
+      return;
+    }
+    const s=S.bank[order[idx]];
+    $("#scarea2").innerHTML=`<p class="small muted">Scenario ${idx+1}/${order.length} · ${score} correct</p><p><b>${esc(s.sc)}</b></p>`+
+      s.opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join("")+`<div id="scwhy2"></div>`;
+    document.querySelectorAll("#scarea2 .opt").forEach(b=>{
+      b.onclick=()=>{ const i=+b.dataset.i;
+        document.querySelectorAll("#scarea2 .opt").forEach(x=>x.disabled=true);
+        b.classList.add(i===s.ans?"right":"wrong");
+        if(i!==s.ans) document.querySelector(`#scarea2 [data-i="${s.ans}"]`).classList.add("right"); else score++;
+        $("#scwhy2").innerHTML=`<div class="${i===s.ans?"feedback-good":"feedback-bad"}">${esc(s.why)}</div>`;
+        setTimeout(()=>{idx++;show();},2300); };
+    });
+  };
+  show();
+}
+async function aiScenario(){
+  const box=$("#aiscen");
+  if(!hasKey()){ box.innerHTML=keyBanner(); return; }
+  box.innerHTML=spinnerHTML("Claude is inventing a scenario…");
+  try{
+    const j=await askClaude(
+      `You create AP Human Geography Unit ${U.num} practice. Reply ONLY with JSON.`,
+      U.stage2.scenarios.aiPrompt + ` JSON: {"sc":"scenario text","opts":["choice1","choice2","choice3","choice4"],"ans":0-3,"why":"1-2 sentence explanation"}. Exactly one clearly best answer.`,
+      {json:true, maxTokens:500});
+    box.innerHTML=`<div class="card"><p><b>${esc(j.sc)}</b></p>`+
+      j.opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join("")+`<div id="aiwhy"></div>
+      <button class="btn sm ghost" style="margin-top:8px" onclick="aiScenario()">Another one ✨</button></div>`;
+    box.querySelectorAll(".opt").forEach(b=>{
+      b.onclick=()=>{ const i=+b.dataset.i;
+        box.querySelectorAll(".opt").forEach(x=>x.disabled=true);
+        b.classList.add(i===j.ans?"right":"wrong");
+        if(i!==j.ans) box.querySelector(`[data-i="${j.ans}"]`).classList.add("right");
+        $("#aiwhy").innerHTML=`<div class="${i===j.ans?"feedback-good":"feedback-bad"}">${esc(j.why)}</div>`; };
+    });
+  }catch(e){ box.innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`; }
+}
+/* classifier */
+function renderClassifier(box){
+  const C = U.stage2.classifier;
+  let order=shuffle(C.bank.map((s,i)=>i)), idx=0, score=0;
+  box.innerHTML=`<div class="card"><h3>${C.icon} ${esc(C.title)}</h3><p class="small muted">${esc(C.intro)}</p><div id="rcarea"></div></div>`;
+  const show=()=>{
+    if(!$("#rcarea")) return;
+    if(idx>=order.length){
+      const ok=score>=C.bank.length-2;
+      $("#rcarea").innerHTML=`<div class="bigscore">${score}/${C.bank.length}</div><p class="muted" style="text-align:center">${ok?"Stamped ✅":"Within 2 of perfect stamps it."}</p>
+        <div class="row" style="justify-content:center"><button class="btn gold" onclick="s2tab('class')">Replay</button>
+        <button class="btn ghost" onclick="aiClassifier()">✨ Claude, serve a new one</button></div><div id="airc" style="margin-top:12px"></div>`;
+      if(ok) markDone("class");
+      return;
+    }
+    const s=C.bank[order[idx]];
+    $("#rcarea").innerHTML=`<p class="small muted">${idx+1}/${order.length} · ${score} correct</p><p style="font-size:1.15rem"><b>${esc(s.r)}</b></p>`+
+      C.labels.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join("")+`<div id="rcwhy"></div>`;
+    document.querySelectorAll("#rcarea .opt").forEach(b=>{
+      b.onclick=()=>{ const i=+b.dataset.i;
+        document.querySelectorAll("#rcarea .opt").forEach(x=>x.disabled=true);
+        b.classList.add(i===s.a?"right":"wrong");
+        if(i!==s.a) document.querySelector(`#rcarea [data-i="${s.a}"]`).classList.add("right"); else score++;
+        $("#rcwhy").innerHTML=`<div class="${i===s.a?"feedback-good":"feedback-bad"}">${esc(s.why)}</div>`;
+        setTimeout(()=>{idx++;show();},2200); };
+    });
+  };
+  show();
+}
+async function aiClassifier(){
+  const box=$("#airc"); const C=U.stage2.classifier;
+  if(!hasKey()){ box.innerHTML=keyBanner(); return; }
+  box.innerHTML=spinnerHTML("Scouting…");
+  try{
+    const j=await askClaude(`You create AP Human Geography Unit ${U.num} practice. Reply ONLY with JSON.`,
+      C.aiPrompt + ` Answer index maps to: ${C.labels.map((l,i)=>i+"="+l).join(", ")}. JSON: {"r":"item","a":0-${C.labels.length-1},"why":"1-2 sentences"}`,
+      {json:true, maxTokens:300});
+    box.innerHTML=`<div class="card"><p style="font-size:1.1rem"><b>${esc(j.r)}</b></p>`+
+      C.labels.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join("")+`<div id="aircwhy"></div>
+      <button class="btn sm ghost" style="margin-top:8px" onclick="aiClassifier()">Another ✨</button></div>`;
+    box.querySelectorAll(".opt").forEach(b=>{ b.onclick=()=>{ const i=+b.dataset.i;
+      box.querySelectorAll(".opt").forEach(x=>x.disabled=true);
+      b.classList.add(i===j.a?"right":"wrong");
+      if(i!==j.a) box.querySelector(`[data-i="${j.a}"]`).classList.add("right");
+      $("#aircwhy").innerHTML=`<div class="${i===j.a?"feedback-good":"feedback-bad"}">${esc(j.why)}</div>`; };});
+  }catch(e){ box.innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`; }
+}
+/* binary/ternary quick-call */
+function renderBinary(box){
+  const B = U.stage2.binary;
+  let order=shuffle(B.bank.map((s,i)=>i)), idx=0, score=0;
+  box.innerHTML=`<div class="card"><h3>${B.icon} ${esc(B.title)}</h3><p class="small muted">${esc(B.intro)}</p><div id="ssarea"></div></div>`;
+  const show=()=>{
+    if(!$("#ssarea")) return;
+    if(idx>=order.length){
+      const ok=score>=B.bank.length-1;
+      $("#ssarea").innerHTML=`<div class="bigscore">${score}/${B.bank.length}</div><p class="muted" style="text-align:center">${ok?"Stamped ✅":"Within 1 of perfect stamps it."}</p><div class="row" style="justify-content:center"><button class="btn gold" onclick="s2tab('binary')">Replay</button></div>`;
+      if(ok) markDone("binary");
+      return;
+    }
+    const s=B.bank[order[idx]];
+    $("#ssarea").innerHTML=`<p class="small muted">${idx+1}/${order.length} · ${score} correct</p><p><b>${esc(s.ev)}</b></p>${s.q?`<p class="muted small">${esc(s.q)}</p>`:""}`+
+      B.choices.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join("")+`<div id="sswhy"></div>`;
+    document.querySelectorAll("#ssarea .opt").forEach(b=>{
+      b.onclick=()=>{ const i=+b.dataset.i;
+        document.querySelectorAll("#ssarea .opt").forEach(x=>x.disabled=true);
+        b.classList.add(i===s.a?"right":"wrong");
+        if(i!==s.a) document.querySelector(`#ssarea [data-i="${s.a}"]`).classList.add("right"); else score++;
+        $("#sswhy").innerHTML=`<div class="${i===s.a?"feedback-good":"feedback-bad"}">${esc(s.why)}</div>`;
+        setTimeout(()=>{idx++;show();},2300); };
+    });
+  };
+  show();
+}
+/* DOK2 short answers */
+function renderDok2SA(box){
+  box.innerHTML=`<div class="card"><h3>✍️ Short Answers <span class="tag dok2">DOK 2</span></h3>
+   <p class="small muted">2–4 sentences each. Claude grades cold against the rubric points, explains warmly, then lets you revise.</p>
+   ${U.stage2.sa.map((s,i)=>`<div style="border-top:1px dashed var(--line); padding:14px 0" id="sawrap${i}">
+     <p><b>Q${i+1}.</b> ${esc(s.q)} <span class="tag">${s.lo}</span> ${P.done["sa"+i]?"<span class='tag core'>✅ passed</span>":""}</p>
+     <textarea id="sa${i}" placeholder="Your answer…"></textarea>
+     <div class="row" style="margin-top:6px"><button class="btn sm" onclick="gradeSA(${i}, false)">Submit for grading</button></div>
+     <div id="safb${i}"></div></div>`).join("")}</div>`;
+}
+async function gradeSA(i, isRevision){
+  const s=U.stage2.sa[i], ans=$("#sa"+i).value.trim(), fb=$("#safb"+i);
+  if(!ans){ fb.innerHTML=`<div class="feedback-bad">Write an answer first.</div>`; return; }
+  if(!hasKey()){ fb.innerHTML=keyBanner()+selfCheckHTML(s.pts); return; }
+  fb.innerHTML=spinnerHTML("The cold reader is grading…");
+  try{
+    const j=await askClaude(GRADER_PERSONA,
+`Question (${s.lo}): ${s.q}
+
+Rubric — award 1 point per element, only if genuinely present:
+${s.pts.map((p,k)=>(k+1)+". "+p).join("\n")}
+
+Student answer${isRevision?" (REVISION after your earlier feedback)":""}:
+"""${ans}"""
+
+Reply ONLY with JSON:
+{"points":[{"n":1,"earned":true|false,"reason":"quote their words; say exactly why earned/not"},...],
+ "praise":"1-2 warm sentences on what they did well",
+ "fix":"if any point missed: precisely what to add or change; else empty string"}`,
+      {json:true, maxTokens:900});
+    const earned=j.points.filter(p=>p.earned).length, total=s.pts.length;
+    fb.innerHTML = `<div style="margin-top:10px">
+      ${j.points.map(p=>`<div class="gr-row"><div class="gr-ic">${p.earned?"✅":"❌"}</div><div class="gr-pt">Point ${p.n}</div><div class="small">${esc(p.reason)}</div></div>`).join("")}
+      <div class="feedback-good"><b>${earned}/${total}.</b> ${esc(j.praise)}</div>
+      ${earned<total?`<div class="feedback-bad"><b>To earn the rest:</b> ${esc(j.fix)}</div>
+        <button class="btn sm gold" onclick="gradeSA(${i}, true)">Revise & resubmit ↺</button>`:""}
+    </div>`;
+    if(earned===total){ markDone("sa"+i); fb.innerHTML += `<div class="confetti">🎉 Full credit — stamped!</div>`; }
+  }catch(e){ fb.innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`+selfCheckHTML(s.pts); }
+}
+
+/* ================= STAGE 3 ================= */
+function renderStage3(app){
+  app.innerHTML=`<div class="card"><h2>Stage III · Think Like a Geographer <span class="tag dok3">DOK 3</span></h2>
+   <p class="small muted">Learning target: <i>${esc(U.stage3.target)}</i> Success = <b>examine and explain with evidence</b>.</p>
+   ${keyBanner()}
+   <div class="row">
+    ${U.stage3.frqs.map((f,i)=>`<button class="btn" onclick="s3tab('frq${i}')">${f.icon} ${esc(f.title)}</button>`).join("")}
+    <button class="btn" onclick="s3tab('datachal')">${U.stage3.dataChallenge.icon} ${esc(U.stage3.dataChallenge.title)}</button>
+   </div></div><div id="s3box"></div>`;
+  s3tab("frq0");
+}
+function s3tab(w){ const b=$("#s3box"); b.innerHTML="";
+  if(w==="datachal") return renderDataChallenge(b);
+  renderFRQ(b, +w.replace("frq","")); }
+function renderFRQ(box, fi){
+  const f=U.stage3.frqs[fi];
+  if(!P.frq[f.id]) P.frq[f.id]={earned:{}};
+  const st=P.frq[f.id];
+  box.innerHTML=`<div class="card"><h3>${esc(f.title)} <span class="tag dok3">${f.parts.length}-point rubric</span></h3>
+   <p class="small muted">${esc(f.intro)}</p>
+   ${svgStim(f.stim)}
+   <div class="scorebar" id="frqbar">${f.parts.map(p=>`<div class="pt ${st.earned[p.k]?"won":""}" id="pt${f.id}${p.k}">${p.k}</div>`).join("")}</div>
+   ${f.parts.map(p=>`<div style="border-top:1px dashed var(--line); padding:12px 0">
+     <p><b>${p.k}.</b> ${esc(p.q)} ${st.earned[p.k]?"<span class='tag core'>✅ earned</span>":""}</p>
+     <textarea id="frq_${f.id}_${p.k}" placeholder="Answer part ${p.k}…"></textarea>
+   </div>`).join("")}
+   <div class="row"><button class="btn gold" onclick="gradeFRQ(${fi}, false)">Submit to the AP reader</button></div>
+   <div id="frqfb_${f.id}"></div></div>`;
+}
+async function gradeFRQ(fi, isRevision){
+  const f=U.stage3.frqs[fi], st=P.frq[f.id], fb=$("#frqfb_"+f.id);
+  const answers={};
+  let any=false;
+  f.parts.forEach(p=>{ const t=$(`#frq_${f.id}_${p.k}`).value.trim(); if(t && !st.earned[p.k]){ answers[p.k]=t; any=true; } });
+  if(!any){ fb.innerHTML=`<div class="feedback-bad">Nothing new to grade — answer at least one unearned part.</div>`; return; }
+  if(!hasKey()){ fb.innerHTML=keyBanner()+`<details class="small"><summary>Self-check rubric</summary><ol>${f.parts.map(p=>`<li><b>${p.k}:</b> ${esc(p.pt)}</li>`).join("")}</ol></details>`; return; }
+  fb.innerHTML=spinnerHTML("The reader has your booklet…");
+  try{
+    const j=await askClaude(GRADER_PERSONA,
+`Stimulus context: ${f.intro} ${f.stimDesc||""}
+
+FRQ parts and rubric (1 point each):
+${f.parts.filter(p=>answers[p.k]).map(p=>`Part ${p.k}: ${p.q}\nRubric: ${p.pt}`).join("\n\n")}
+
+Student answers${isRevision?" (REVISIONS of previously missed parts)":""}:
+${Object.entries(answers).map(([k,v])=>`Part ${k}: """${v}"""`).join("\n")}
+
+Reply ONLY with JSON:
+{"parts":[{"k":"A","earned":true|false,"reason":"cold verdict, warm explanation — quote their words, state exactly what earns the point"}...],
+ "overall":"2-3 warm sentences: strongest habit shown + the single most important upgrade"}`,
+      {json:true, maxTokens:1600});
+    j.parts.forEach(p=>{ if(p.earned && !st.earned[p.k]){ st.earned[p.k]=true; const dot=$(`#pt${f.id}${p.k}`); if(dot) dot.classList.add("won"); }
+      else if(!p.earned){ const dot=$(`#pt${f.id}${p.k}`); if(dot){ dot.classList.add("lost"); setTimeout(()=>dot&&dot.classList.remove("lost"),2500); } } });
+    save();
+    const total=Object.keys(st.earned).length;
+    fb.innerHTML = j.parts.map(p=>`<div class="gr-row"><div class="gr-ic">${p.earned?"✅":"❌"}</div><div class="gr-pt">Part ${p.k}</div><div class="small">${esc(p.reason)}</div></div>`).join("")
+      + `<div class="feedback-good"><b>Score so far: ${total}/${f.parts.length}.</b> ${esc(j.overall)}</div>`
+      + (total<f.parts.length?`<div class="banner info">Revise the ❌ parts above and resubmit — the reader regrades only what's still open.</div>`:"");
+    if(total===f.parts.length){ markDone("frq_"+f.id); fb.innerHTML+=`<div class="confetti">🎉 ${total}/${total} — a perfect FRQ. Stamped!</div>`; }
+  }catch(e){ fb.innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`; }
+}
+/* data challenge (multi-stimulus + capstone) */
+function renderDataChallenge(box){
+  const D = U.stage3.dataChallenge;
+  let lvl=0; const notes=[];
+  box.innerHTML=`<div class="card"><h3>${D.icon} ${esc(D.title)} <span class="tag dok3">DOK 3</span></h3>
+   <p class="small muted">${esc(D.intro)}</p>
+   <div id="dcarea"></div></div>`;
+  const show=()=>{
+    if(!$("#dcarea")) return;
+    if(lvl<D.levels.length){
+      const L=D.levels[lvl];
+      $("#dcarea").innerHTML = svgStim(L.stim) +
+       `<p class="small muted" style="margin-top:6px">${esc(L.note)}</p>
+        <p><b>${esc(L.prompt||("Describe what you observe in: "+L.name))}</b></p>
+        <textarea id="dcnote"></textarea>
+        <div class="row" style="margin-top:8px"><button class="btn" onclick="window.__dcNext()">Next →</button></div>`;
+      window.__dcNext=()=>{ const t=$("#dcnote").value.trim(); if(!t){alert("Write your observation first — that's the evidence trail.");return;} notes.push(t); lvl++; show(); };
+    } else {
+      $("#dcarea").innerHTML = `<div class="grid3">${D.levels.map(L=>svgStim(L.stim)).join("")}</div>
+        <p style="margin-top:10px"><b>Capstone:</b> ${esc(D.finalQ)}</p>
+        <textarea id="dcfinal" style="min-height:130px"></textarea>
+        <div class="row" style="margin-top:8px"><button class="btn gold" onclick="window.__dcGrade()">Submit to the reader</button></div><div id="dcfb"></div>`;
+      window.__dcGrade=async ()=>{
+        const ans=$("#dcfinal").value.trim(), fb=$("#dcfb");
+        if(!ans){fb.innerHTML=`<div class="feedback-bad">Write the capstone answer first.</div>`;return;}
+        if(!hasKey()){ fb.innerHTML=keyBanner()+selfCheckHTML(D.pts); return; }
+        fb.innerHTML=spinnerHTML("Grading the capstone…");
+        try{
+          const j=await askClaude(GRADER_PERSONA,
+`Task: ${D.finalQ}
+
+The student first wrote these stage-by-stage observations:
+${D.levels.map((L,i)=>`${L.name}: """${notes[i]}"""`).join("\n")}
+
+Rubric (1 pt each):
+${D.pts.map((p,i)=>(i+1)+". "+p).join("\n")}
+
+Capstone answer: """${ans}"""
+
+Reply ONLY with JSON: {"points":[{"n":1,"earned":true,"reason":"..."},...],"praise":"...","fix":"..."}`,
+            {json:true, maxTokens:1000});
+          const earned=j.points.filter(p=>p.earned).length;
+          fb.innerHTML=j.points.map(p=>`<div class="gr-row"><div class="gr-ic">${p.earned?"✅":"❌"}</div><div class="gr-pt">Point ${p.n}</div><div class="small">${esc(p.reason)}</div></div>`).join("")+
+            `<div class="feedback-good"><b>${earned}/${D.pts.length}.</b> ${esc(j.praise)}</div>`+
+            (earned<D.pts.length?`<div class="feedback-bad">${esc(j.fix)}</div><button class="btn sm gold" onclick="window.__dcGrade()">Revise & resubmit ↺</button>`:"");
+          if(earned===D.pts.length){ markDone("datachal"); fb.innerHTML+=`<div class="confetti">🎉 Challenge cleared — stamped.</div>`; }
+        }catch(e){ fb.innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`; }
+      };
+    }
+  };
+  show();
+}
+
+/* ================= STAGE 4 ================= */
+function renderStage4(app){
+  app.innerHTML=`<div class="card"><h2>Stage IV · ${esc(U.stage4.name)} <span class="tag dok4">DOK 4</span></h2>
+   <p class="small muted">Learning target: <i>${esc(U.stage4.target)}</i> Success = <b>explore and explain with examples and evidence</b>.</p>
+   ${keyBanner()}
+   <div class="row">
+     <button class="btn" onclick="s4tab('debate')">⚔️ ${esc(U.stage4.debate.title)}</button>
+     <button class="btn" onclick="s4tab('sketch')">${U.stage4.sketch.icon} ${esc(U.stage4.sketch.title)}</button>
+   </div></div><div id="s4box"></div>`;
+  s4tab("debate");
+}
+function s4tab(w){ const b=$("#s4box"); b.innerHTML=""; (w==="debate"?renderDebate:renderSketch)(b); }
+/* debate */
+let DB=null;
+function renderDebate(box){
+  const D=U.stage4.debate;
+  box.innerHTML=`<div class="card"><h3>⚔️ ${esc(D.title)}</h3>
+   <p class="small muted">${esc(D.intro)}</p>
+   <div class="row"><select id="dbtopic">${D.topics.map((t,i)=>`<option value="${i}">${esc(t)}</option>`).join("")}</select>
+   <button class="btn gold" onclick="startDebate()">Take the podium ▶</button></div>
+   <div id="dbarea" style="margin-top:12px"></div></div>`;
+}
+async function startDebate(){
+  const D=U.stage4.debate;
+  if(!hasKey()){ $("#dbarea").innerHTML=keyBanner(); return; }
+  DB={topic:D.topics[+$("#dbtopic").value], round:0, history:[], mine:[]};
+  $("#dbarea").innerHTML=`<div class="chatbox" id="dbchat"></div><div id="dbinput"></div>`;
+  addMsg("judge","THE JUDGE", `Debate topic — ${DB.topic}\nClaude argues as ${D.aiRole}. You speak as ${D.myRole}. Three rounds. Make claims, give reasoning, cite real-world evidence.`);
+  await claudeDebateTurn(`Open the debate: 3-5 punchy sentences arguing your position with at least one real-world example. Stay in character.`);
+  showDebateInput();
+}
+function addMsg(cls, who, text){
+  const c=$("#dbchat"); if(!c) return;
+  c.appendChild(el("div",{class:"msg "+cls},`<div class="who">${esc(who)}</div>${esc(text)}`));
+  c.scrollTop=c.scrollHeight;
+}
+async function claudeDebateTurn(instruction){
+  const D=U.stage4.debate;
+  addMsg("ai","CLAUDE · "+D.aiRole.toUpperCase(),"…");
+  const c=$("#dbchat");
+  try{
+    const sys=`${D.persona} Topic: ${DB.topic}. Keep replies 3-6 sentences, vivid, specific, respectful but competitive. You may not invent facts. If the student makes a strong point, concede its force before counterattacking.`;
+    const txt=await askClaude(sys, instruction, {history:DB.history, maxTokens:600});
+    DB.history.push({role:"user",content:instruction},{role:"assistant",content:txt});
+    c.lastChild.remove(); addMsg("ai","CLAUDE · "+D.aiRole.toUpperCase(), txt);
+  }catch(e){ c.lastChild.remove(); addMsg("judge","ERROR", e.message); }
+}
+function showDebateInput(){
+  const D=U.stage4.debate;
+  $("#dbinput").innerHTML=`<textarea id="dbsay" placeholder="Round ${DB.round+1}/3 — your rebuttal as ${esc(D.myRole)} (claim → reasoning → real-world evidence)…"></textarea>
+   <div class="row" style="margin-top:6px"><button class="btn" onclick="debateReply()">Deliver rebuttal ⚔️</button></div>`;
+}
+async function debateReply(){
+  const D=U.stage4.debate;
+  const t=$("#dbsay").value.trim(); if(!t) return;
+  DB.mine.push(t); addMsg("me","YOU · "+D.myRole.toUpperCase(), t); DB.round++;
+  $("#dbinput").innerHTML=spinnerHTML("Opponent preparing…");
+  if(DB.round<3){
+    await claudeDebateTurn(`The student rebutted: """${t}""" — counter it in character, escalate with a new example.`);
+    showDebateInput();
+  } else {
+    await claudeDebateTurn(`The student's final rebuttal: """${t}""" — give a brief closing statement (2-3 sentences), then yield to the judge.`);
+    $("#dbinput").innerHTML=spinnerHTML("The Judge is writing the decision…");
+    try{
+      const j=await askClaude(GRADER_PERSONA,
+`You are now THE JUDGE of a debate (topic: ${DB.topic}; Claude argued as ${D.aiRole}, the student as ${D.myRole}).
+Write a judge's decision in the exact style of AP scoring commentary. The student's three rebuttals were:
+Round 1: """${DB.mine[0]}"""
+Round 2: """${DB.mine[1]}"""
+Round 3: """${DB.mine[2]}"""
+
+Requirements: QUOTE at least three of the student's own sentences/phrases verbatim (in quotation marks) and evaluate each as an AP reader would (claim? reasoning? evidence?). Score each round 0-2 (claim-reasoning-evidence), give a total out of 6, declare a winner honestly (Claude wins if the student's argumentation was weak), and end with one sentence connecting the debate to the real world today. Reply ONLY with JSON: {"decision":"the full commentary text","score":0-6,"winner":"student"|"claude"}`,
+        {json:true, maxTokens:1200});
+      $("#dbinput").innerHTML="";
+      addMsg("judge","THE JUDGE'S DECISION — "+j.score+"/6 — winner: "+j.winner.toUpperCase(), j.decision);
+      if(j.score>=4){ markDone("debate"); addMsg("judge","🎉","Stamped: The Great Debate complete."); }
+      else addMsg("judge","REMATCH?","Score 4+/6 to stamp this. The podium awaits.");
+    }catch(e){ $("#dbinput").innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`; }
+  }
+}
+/* sketch + Socratic interview */
+let VM=null;
+function renderSketch(box){
+  const S=U.stage4.sketch;
+  box.innerHTML=`<div class="card"><h3>${S.icon} ${esc(S.title)}</h3>
+   <p class="small muted">${esc(S.intro)}</p>
+   <canvas id="vmap" width="640" height="360"></canvas>
+   <div class="row" style="margin-top:6px">
+     <button class="btn sm ghost" onclick="vmClear()">Clear sketch</button>
+     <input type="text" id="vmname" placeholder="${esc(S.namePlaceholder)}" style="flex:1; min-width:200px">
+   </div>
+   <p style="margin-top:10px"><b>${esc(S.traitsLabel)}</b></p>
+   <textarea id="vmtraits" placeholder="1) …  2) …  3) …"></textarea>
+   <div class="row" style="margin-top:8px"><button class="btn gold" onclick="vmSubmit()">Begin the interview 🎙️</button></div>
+   <div id="vmchat" style="margin-top:12px"></div></div>`;
+  const cv=$("#vmap"), ctx=cv.getContext("2d");
+  ctx.fillStyle="#f3ecd8"; ctx.fillRect(0,0,640,360);
+  ctx.strokeStyle="#c9b98a"; for(let x=0;x<640;x+=40){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,360);ctx.stroke();}
+  for(let y=0;y<360;y+=40){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(640,y);ctx.stroke();}
+  ctx.strokeStyle="#a33b2e"; ctx.lineWidth=3; ctx.lineJoin="round";
+  let drawing=false, drew=false;
+  const pos=e=>{ const r=cv.getBoundingClientRect(); const p=e.touches?e.touches[0]:e;
+    return [(p.clientX-r.left)*640/r.width,(p.clientY-r.top)*360/r.height]; };
+  const down=e=>{drawing=true; drew=true; const [x,y]=pos(e); ctx.beginPath(); ctx.moveTo(x,y); e.preventDefault();};
+  const move=e=>{if(!drawing)return; const [x,y]=pos(e); ctx.lineTo(x,y); ctx.stroke(); e.preventDefault();};
+  const up=()=>drawing=false;
+  cv.onmousedown=down; cv.onmousemove=move; cv.onmouseup=cv.onmouseleave=up;
+  cv.ontouchstart=down; cv.ontouchmove=move; cv.ontouchend=up;
+  window.vmClear=()=>{ renderSketch($("#s4box")); };
+  window.__vmDrew=()=>drew;
+}
+async function vmSubmit(){
+  const S=U.stage4.sketch;
+  const name=$("#vmname").value.trim(), traits=$("#vmtraits").value.trim(), chat=$("#vmchat");
+  if(!name||!traits){ chat.innerHTML=`<div class="feedback-bad">${esc(S.needBoth)}</div>`; return; }
+  if(!window.__vmDrew()){ chat.innerHTML=`<div class="feedback-bad">Sketch first — even a rough version. Commit to the drawing; that's the point.</div>`; return; }
+  if(!hasKey()){ chat.innerHTML=keyBanner(); return; }
+  VM={history:[], n:0};
+  chat.innerHTML=`<div class="chatbox" id="vmchatbox"></div><div id="vminput"></div>`;
+  VM.sys = S.interviewSys.replace("{NAME}", name).replace("{TRAITS}", traits);
+  $("#vminput").innerHTML=spinnerHTML("The professor is looking at your sketch…");
+  try{
+    const q=await askClaude(VM.sys, `The student has finished the sketch and is ready. Ask question 1.`, {maxTokens:300});
+    VM.history.push({role:"user",content:"The student has finished the sketch and is ready. Ask question 1."},{role:"assistant",content:q});
+    vmAdd("ai","PROFESSOR",q); vmInput();
+  }catch(e){ chat.innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`; }
+}
+function vmAdd(cls,who,txt){ const c=$("#vmchatbox"); c.appendChild(el("div",{class:"msg "+cls},`<div class="who">${esc(who)}</div>${esc(txt)}`)); c.scrollTop=c.scrollHeight; }
+function vmInput(){ $("#vminput").innerHTML=`<textarea id="vmsay" placeholder="Your answer…"></textarea><div class="row" style="margin-top:6px"><button class="btn" onclick="vmReply()">Answer</button></div>`; }
+async function vmReply(){
+  const t=$("#vmsay").value.trim(); if(!t) return;
+  vmAdd("me","YOU",t); VM.n++;
+  $("#vminput").innerHTML=spinnerHTML("…");
+  const instr = VM.n<3 ? `Student's answer: """${t}""" — briefly acknowledge, then ask question ${VM.n+1}.` :
+    `Student's final answer: """${t}""" — now give the closing reflection as instructed.`;
+  try{
+    const r=await askClaude(VM.sys, instr, {history:VM.history, maxTokens:500});
+    VM.history.push({role:"user",content:instr},{role:"assistant",content:r});
+    vmAdd(VM.n<3?"ai":"judge", VM.n<3?"PROFESSOR":"PROFESSOR — CLOSING REFLECTION", r);
+    if(VM.n<3) vmInput(); else { $("#vminput").innerHTML=""; markDone("sketch"); vmAdd("judge","🎉","Stamped."); }
+  }catch(e){ $("#vminput").innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`; }
+}
+
+/* ================= STAGE 5: BOSS ================= */
+let BOSS=null;
+function renderStage5(app){
+  app.innerHTML=`<div class="card"><h2>Stage V · Boss Battle <span class="tag">Personal Progress Check</span></h2>
+   <p class="small muted">Mirrors AP Classroom's PPC ${U.num}: <b>20 multiple-choice</b> + <b>1 stimulus FRQ</b> graded by the cold reader. Your report breaks results down by topic and learning objective.</p>
+   ${keyBanner()}
+   ${P.boss?`<div class="banner info">Last run: ${P.boss.mc}/20 MC · FRQ ${P.boss.frq==null?"—":P.boss.frq+"/"+U.stage3.frqs[0].parts.length}</div>`:""}
+   <button class="btn red" onclick="startBoss()">⚔️ Enter the arena</button>
+   <div id="bossarea" style="margin-top:14px"></div></div>`;
+}
+function startBoss(){
+  BOSS={order:shuffle(BOSS_MC.map((q,i)=>i)), idx:0, right:[], wrong:[]};
+  bossQ();
+}
+function bossQ(){
+  const area=$("#bossarea");
+  if(!area) return;
+  if(BOSS.idx>=BOSS.order.length) return bossFRQ();
+  const q=BOSS_MC[BOSS.order[BOSS.idx]];
+  area.innerHTML=`<p class="small muted">Question ${BOSS.idx+1}/20</p><p><b>${esc(q.q)}</b></p>`+
+    q.o.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join("");
+  area.querySelectorAll(".opt").forEach(b=>{
+    b.onclick=()=>{ const i=+b.dataset.i;
+      area.querySelectorAll(".opt").forEach(x=>x.disabled=true);
+      b.classList.add(i===q.a?"right":"wrong");
+      if(i===q.a) BOSS.right.push(q); else { BOSS.wrong.push(q); area.querySelector(`[data-i="${q.a}"]`).classList.add("right"); }
+      setTimeout(()=>{BOSS.idx++; bossQ();}, i===q.a?450:1300); };
+  });
+}
+function bossFRQ(){
+  const f=U.stage3.frqs[0];
+  $("#bossarea").innerHTML=`<div class="banner info"><b>MC complete: ${BOSS.right.length}/20.</b> Now the stimulus FRQ — answer all parts, one submission, exam conditions.</div>
+   ${svgStim(f.stim)}
+   <p class="small muted">${esc(f.intro)}</p>
+   ${f.parts.map(p=>`<p style="margin-top:8px"><b>${p.k}.</b> ${esc(p.q)}</p><textarea id="bfrq${p.k}"></textarea>`).join("")}
+   <div class="row" style="margin-top:8px"><button class="btn gold" onclick="bossGrade()">Submit the whole booklet</button>
+   <button class="btn ghost" onclick="bossReport(null)">Skip FRQ → report MC only</button></div><div id="bossfb"></div>`;
+}
+async function bossGrade(){
+  const f=U.stage3.frqs[0], fb=$("#bossfb");
+  const answers=f.parts.map(p=>({k:p.k, q:p.q, pt:p.pt, a:$("#bfrq"+p.k).value.trim()}));
+  if(answers.some(x=>!x.a)){ fb.innerHTML=`<div class="feedback-bad">Exam conditions: every part needs an answer (even a brave guess).</div>`; return; }
+  if(!hasKey()){ fb.innerHTML=keyBanner(); return; }
+  fb.innerHTML=spinnerHTML("Reading all parts…");
+  try{
+    const j=await askClaude(GRADER_PERSONA,
+`Stimulus: ${f.intro} ${f.stimDesc||""}
+
+Grade all ${f.parts.length} parts, 1 point each, cold:
+${answers.map(x=>`Part ${x.k}: ${x.q}\nRubric: ${x.pt}\nStudent: """${x.a}"""`).join("\n\n")}
+
+Reply ONLY with JSON: {"parts":[{"k":"A","earned":true,"reason":"..."},...],"overall":"warm 2-3 sentence wrap-up"}`,
+      {json:true, maxTokens:1800});
+    const sc=j.parts.filter(p=>p.earned).length;
+    fb.innerHTML=j.parts.map(p=>`<div class="gr-row"><div class="gr-ic">${p.earned?"✅":"❌"}</div><div class="gr-pt">Part ${p.k}</div><div class="small">${esc(p.reason)}</div></div>`).join("");
+    bossReport(sc, j.overall);
+  }catch(e){ fb.innerHTML=`<div class="feedback-bad">AI error: ${esc(e.message)}</div>`; }
+}
+function bossReport(frqScore, overall){
+  P.boss={mc:BOSS.right.length, frq:frqScore}; save();
+  const byTopic={};
+  Object.keys(TOPICS).forEach(t=>byTopic[t]={r:0,w:0});
+  BOSS.right.forEach(q=>{ if(byTopic[q.t]) byTopic[q.t].r++; });
+  BOSS.wrong.forEach(q=>{ if(byTopic[q.t]) byTopic[q.t].w++; });
+  const rows=Object.keys(TOPICS).map(t=>{
+    const {r,w}=byTopic[t]; const tot=r+w; if(!tot) return "";
+    const pct=Math.round(100*r/tot);
+    const loop = pct<100 ? `<a href="#" onclick="go('stage1');return false;">drill vocab</a> · <a href="#" onclick="go('stage2');return false;">reapply</a>` : "—";
+    return `<tr><td>${t} ${esc(TOPICS[t].name)}</td><td>${TOPICS[t].lo}</td><td>${r}/${tot} (${pct}%)</td><td class="small">${loop}</td></tr>`;
+  }).join("");
+  const mcPct=Math.round(100*BOSS.right.length/20);
+  const maxFrq=U.stage3.frqs[0].parts.length;
+  const passed = mcPct>=80 && (frqScore==null || frqScore>=maxFrq-2);
+  $("#bossarea").insertAdjacentHTML("beforeend", `
+   <div class="card" style="margin-top:14px"><h2>📜 Expedition Report</h2>
+    <div class="bigscore">${BOSS.right.length}/20 MC ${frqScore!=null?`· ${frqScore}/${maxFrq} FRQ`:""}</div>
+    ${overall?`<p class="muted" style="text-align:center">${esc(overall)}</p>`:""}
+    <table class="report"><tr><th>Topic</th><th>LO</th><th>MC score</th><th>Loop back</th></tr>${rows}</table>
+    ${passed?`<div class="confetti" style="margin-top:12px">🏅🌍 PASSPORT COMPLETE — Unit ${U.num} conquered. 🌍🏅</div>`:`<div class="banner warn" style="margin-top:12px">80%+ MC (and a strong FRQ) earns the passport seal. The loop-back links target your weakest topics.</div>`}
+   </div>`);
+  if(passed) markDone("boss");
+}
+
+/* ---------- init ---------- */
+renderNav(); go("home");
+
+</script>
+</html>
